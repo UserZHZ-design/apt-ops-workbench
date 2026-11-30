@@ -1,219 +1,149 @@
 {
-  "week": "2026年第47周",
-  "week_label": "2026年11月23日 ~ 2026年11月29日",
-  "generated_at": "2026-11-23T08:27:10Z",
+  "week": "2026年第48周",
+  "week_label": "2026年11月30日 ~ 2026年12月6日",
+  "generated_at": "2026-11-30T09:16:54Z",
   "source": "uapis.cn + deepseek",
   "hotspot": {
     "douyin": [
       {
         "index": 1,
-        "title": "现货黄金重返3600美元",
-        "url": "https://www.douyin.com/search/%E7%8E%B0%E8%B4%A7%E9%BB%84%E9%87%91%E9%87%8D%E8%BF%943600%E7%BE%8E%E5%85%83?type=general",
-        "hot": "12125261",
-        "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015/owOIze7RADJAlDJHFKFIgOQE9AkHAJWfA5BrN5~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=7GMOv7pYwYa86tKIOlostK0WAFs%3D&from=3218412987"
+        "title": "金正恩将访华",
+        "url": "https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 2,
-        "title": "2027国考今起可打印准考证",
-        "url": "https://www.douyin.com/search/2027%E5%9B%BD%E8%80%83%E4%BB%8A%E8%B5%B7%E5%8F%AF%E6%89%93%E5%8D%B0%E5%87%86%E8%80%83%E8%AF%81?type=general",
-        "hot": "11296245",
-        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/o0l7AefDCEn294rA6gKH8AD4DBzAjEMWFBA3Ig~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=OGLZ1n%2BfpFLbuKiYKSzPCsx81d8%3D&from=3218412987"
+        "title": "巴基斯坦航天员顺利出舱",
+        "url": "https://www.douyin.com/search/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E9%A1%BA%E5%88%A9%E5%87%BA%E8%88%B1?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 3,
-        "title": "APEC“红利”看得见摸得着",
-        "url": "https://www.douyin.com/search/APEC%E2%80%9C%E7%BA%A2%E5%88%A9%E2%80%9D%E7%9C%8B%E5%BE%97%E8%A7%81%E6%91%B8%E5%BE%97%E7%9D%80?type=general",
-        "hot": "11236803",
-        "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015/oopebvFxXfE27w8fIsXQANMVHfAtlC3ABL8uYf~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=%2FRxhNux5E%2FBcMq3DnQS6%2B1jMupk%3D&from=3218412987"
+        "title": "同奏长三角一体化澎湃的时代交响",
+        "url": "https://www.douyin.com/search/%E5%90%8C%E5%A5%8F%E9%95%BF%E4%B8%89%E8%A7%92%E4%B8%80%E4%BD%93%E5%8C%96%E6%BE%8E%E6%B9%83%E7%9A%84%E6%97%B6%E4%BB%A3%E4%BA%A4%E5%93%8D?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 4,
-        "title": "掘金加时胜公牛",
-        "url": "https://www.douyin.com/search/%E6%8E%98%E9%87%91%E5%8A%A0%E6%97%B6%E8%83%9C%E5%85%AC%E7%89%9B?type=general",
-        "hot": "11109155",
-        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYBTAqagyi4ziAdCI1iB5HfzI7U1gQlpADD0Oe~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=ZKTmWE8ANIIt7itU3ZW2eTF050Q%3D&from=3218412987"
+        "title": "桑托斯压哨上篮绝杀快船",
+        "url": "https://www.douyin.com/search/%E6%A1%91%E6%89%98%E6%96%AF%E5%8E%8B%E5%93%A8%E4%B8%8A%E7%AF%AE%E7%BB%9D%E6%9D%80%E5%BF%AB%E8%88%B9?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 5,
-        "title": "黄山迎客松为何成为中国名片",
-        "url": "https://www.douyin.com/search/%E9%BB%84%E5%B1%B1%E8%BF%8E%E5%AE%A2%E6%9D%BE%E4%B8%BA%E4%BD%95%E6%88%90%E4%B8%BA%E4%B8%AD%E5%9B%BD%E5%90%8D%E7%89%87?type=general",
-        "hot": "10547008",
-        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/owXzfADAvO8AsF9Sre0qpECAgIbCBiRIXi1jEx~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=bL0xHNKQNWrbfT5gUuV8XGmbIbc%3D&from=3218412987"
+        "title": "中国男篮致歉",
+        "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E8%87%B4%E6%AD%89?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 6,
-        "title": "韩国KOSPI指数开盘下跌2.77%",
-        "url": "https://www.douyin.com/search/%E9%9F%A9%E5%9B%BDKOSPI%E6%8C%87%E6%95%B0%E5%BC%80%E7%9B%98%E4%B8%8B%E8%B7%8C2.77%25?type=general",
-        "hot": "10542565",
-        "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015/ooTBIuaDAB4UpE6qQziADwEOIoBUjOLIPviZj~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=Z1HVvsC0l60QdT7YxPEK7U%2BRoEo%3D&from=3218412987"
+        "title": "神舟二十三号返回全记录",
+        "url": "https://www.douyin.com/search/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 7,
-        "title": "稳股市三项新政发布",
-        "url": "https://www.douyin.com/search/%E7%A8%B3%E8%82%A1%E5%B8%82%E4%B8%89%E9%A1%B9%E6%96%B0%E6%94%BF%E5%8F%91%E5%B8%83?type=general",
-        "hot": "9381960",
-        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oQ37iiFAiI8IgvgFWCPfnlyAelws1BCQADj8Bt~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=rJW3B3nQhmzFwbzTzur2mHMpeLE%3D&from=3218412987"
+        "title": "航天员出舱为什么要抬着走",
+        "url": "https://www.douyin.com/search/%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E6%8A%AC%E7%9D%80%E8%B5%B0?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 8,
-        "title": "沪深北交易所调整融资保证金比例",
-        "url": "https://www.douyin.com/search/%E6%B2%AA%E6%B7%B1%E5%8C%97%E4%BA%A4%E6%98%93%E6%89%80%E8%B0%83%E6%95%B4%E8%9E%8D%E8%B5%84%E4%BF%9D%E8%AF%81%E9%87%91%E6%AF%94%E4%BE%8B?type=general",
-        "hot": "9364626",
-        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0uoIIoCWiQ1xRCT4LaZP36H4wPEAiJIInQBA~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=LCg6AfdtwlSVIFGI4dcJNNUM4wU%3D&from=3218412987"
+        "title": "大宋舞王丝滑摇",
+        "url": "https://www.douyin.com/search/%E5%A4%A7%E5%AE%8B%E8%88%9E%E7%8E%8B%E4%B8%9D%E6%BB%91%E6%91%87?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 9,
-        "title": "耐高新赛季揭幕战开赛",
-        "url": "https://www.douyin.com/search/%E8%80%90%E9%AB%98%E6%96%B0%E8%B5%9B%E5%AD%A3%E6%8F%AD%E5%B9%95%E6%88%98%E5%BC%80%E8%B5%9B?type=general",
-        "hot": "9336943",
-        "cover": "https://p26-sign.douyinpic.com/tos-cn-i-dy/2b750113f9074f818c6ac03be2517f91~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=NvGHA5RGl5IvzcePYF3JMZSlPbk%3D&from=3218412987"
+        "title": "神舟二十三号返回任务圆满成功",
+        "url": "https://www.douyin.com/search/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E4%BB%BB%E5%8A%A1%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 10,
-        "title": "美食的尽头是treetree炸鸡",
-        "url": "https://www.douyin.com/search/%E7%BE%8E%E9%A3%9F%E7%9A%84%E5%B0%BD%E5%A4%B4%E6%98%AFtreetree%E7%82%B8%E9%B8%A1?type=general",
-        "hot": "9273256",
-        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8eWFu7gB6GADCoI27L05ADfJqy9QgDFuaCOfA~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=HTL4LYcLZc6ShXMgjSBJecaKPwI%3D&from=3218412987"
+        "title": "中国男篮加时不敌黎巴嫩",
+        "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E5%8A%A0%E6%97%B6%E4%B8%8D%E6%95%8C%E9%BB%8E%E5%B7%B4%E5%AB%A9?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 11,
-        "title": "两京十五日成毅打戏",
-        "url": "https://www.douyin.com/search/%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E6%88%90%E6%AF%85%E6%89%93%E6%88%8F?type=general",
-        "hot": "9106709",
-        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oMfrFA9QARDAfAYEKlFbWIEuADLaIgB6JiCCCA~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=4Pzb%2Fdey4eTser9VtsYuoAXrY1s%3D&from=3218412987"
+        "title": "阿森纳2:2曼城",
+        "url": "https://www.douyin.com/search/%E9%98%BF%E6%A3%AE%E7%BA%B32%3A2%E6%9B%BC%E5%9F%8E?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 12,
-        "title": "黎曼猜想是什么",
-        "url": "https://www.douyin.com/search/%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E6%98%AF%E4%BB%80%E4%B9%88?type=general",
-        "hot": "9100002",
-        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/osvOgIARr1DdWFKBIIgIsiQ8ISCgiaQP5wwAi~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=dsedzAD77uO%2Fa%2BfD6zSuEyA2n%2BE%3D&from=3218412987"
+        "title": "向鹏黄友政确认加盟德甲联赛",
+        "url": "https://www.douyin.com/search/%E5%90%91%E9%B9%8F%E9%BB%84%E5%8F%8B%E6%94%BF%E7%A1%AE%E8%AE%A4%E5%8A%A0%E7%9B%9F%E5%BE%B7%E7%94%B2%E8%81%94%E8%B5%9B?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 13,
-        "title": "平谷网络辟谣宣传走进校园",
-        "url": "https://www.douyin.com/search/%E5%B9%B3%E8%B0%B7%E7%BD%91%E7%BB%9C%E8%BE%9F%E8%B0%A3%E5%AE%A3%E4%BC%A0%E8%B5%B0%E8%BF%9B%E6%A0%A1%E5%9B%AD?type=general",
-        "hot": "9098440",
-        "cover": "https://p26-sign.douyinpic.com/tos-cn-i-dy/42269e9a287244c3ab112c03c3cbecd2~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=C4D%2FeGDyTutUZCzKOkGicD3HdYM%3D&from=3218412987"
+        "title": "朝左边睡觉影响心脏吗",
+        "url": "https://www.douyin.com/search/%E6%9C%9D%E5%B7%A6%E8%BE%B9%E7%9D%A1%E8%A7%89%E5%BD%B1%E5%93%8D%E5%BF%83%E8%84%8F%E5%90%97?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 14,
-        "title": "我和斗破的故事",
-        "url": "https://www.douyin.com/search/%E6%88%91%E5%92%8C%E6%96%97%E7%A0%B4%E7%9A%84%E6%95%85%E4%BA%8B?type=general",
-        "hot": "8987019",
-        "cover": "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oM3ry6gAAAAvA9mOwIFoAeoDsfZmPCnEEACAEQ~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=uZbTeg%2Fzd0s1JHz1NWJw7reHOHA%3D&from=3218412987"
+        "title": "简约的秋冬韩系松弛风look",
+        "url": "https://www.douyin.com/search/%E7%AE%80%E7%BA%A6%E7%9A%84%E7%A7%8B%E5%86%AC%E9%9F%A9%E7%B3%BB%E6%9D%BE%E5%BC%9B%E9%A3%8Elook?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 15,
-        "title": "长春大冬会小冰凌来啦",
-        "url": "https://www.douyin.com/search/%E9%95%BF%E6%98%A5%E5%A4%A7%E5%86%AC%E4%BC%9A%E5%B0%8F%E5%86%B0%E5%87%8C%E6%9D%A5%E5%95%A6?type=general",
-        "hot": "8977579",
-        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oI6IcfsKBDSB1EjFZ0FQAmQE7AgyDSffBZCWhU~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=%2BiFoDZ2spZ7egyzhuN8KU1RsNcI%3D&from=3218412987"
+        "title": "王楚钦孙颖莎2:1胜印度组合",
+        "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E2%3A1%E8%83%9C%E5%8D%B0%E5%BA%A6%E7%BB%84%E5%90%88?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 16,
-        "title": "行贿犯罪嫌疑人刘贤志被遣返回国",
-        "url": "https://www.douyin.com/search/%E8%A1%8C%E8%B4%BF%E7%8A%AF%E7%BD%AA%E5%AB%8C%E7%96%91%E4%BA%BA%E5%88%98%E8%B4%A4%E5%BF%97%E8%A2%AB%E9%81%A3%E8%BF%94%E5%9B%9E%E5%9B%BD?type=general",
-        "hot": "8739617",
-        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/owGVKeevBVGXWL2B5YLCAJG8IBgBeQXA72g8dG~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=HdW%2BFuRrhZqgzhOrrT14y3DaeoA%3D&from=3218412987"
+        "title": "孙志洋任武汉市委书记",
+        "url": "https://www.douyin.com/search/%E5%AD%99%E5%BF%97%E6%B4%8B%E4%BB%BB%E6%AD%A6%E6%B1%89%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 17,
-        "title": "kissmysoul手势舞挑战",
-        "url": "https://www.douyin.com/search/kissmysoul%E6%89%8B%E5%8A%BF%E8%88%9E%E6%8C%91%E6%88%98?type=general",
-        "hot": "8453471",
-        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o4vVAQBieN6faE4WZgBLBIHgEAl1d5BSkdQAiB~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=Nr3mtq3ViJKhzt2L4MYpNBfDojw%3D&from=3218412987"
+        "title": "马刺大胜凯尔特人",
+        "url": "https://www.douyin.com/search/%E9%A9%AC%E5%88%BA%E5%A4%A7%E8%83%9C%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 18,
-        "title": "两京十五日首播辣评",
-        "url": "https://www.douyin.com/search/%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E9%A6%96%E6%92%AD%E8%BE%A3%E8%AF%84?type=general",
-        "hot": "8194261",
-        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/ocHZIDiMJDAqxFTzwsF0A9rCsAQgVBpAIff1CE~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=OGqYAVSPqir97JHzIl5CldZblmo%3D&from=3218412987"
+        "title": "摄影师拍到神舟返回绝美画面",
+        "url": "https://www.douyin.com/search/%E6%91%84%E5%BD%B1%E5%B8%88%E6%8B%8D%E5%88%B0%E7%A5%9E%E8%88%9F%E8%BF%94%E5%9B%9E%E7%BB%9D%E7%BE%8E%E7%94%BB%E9%9D%A2?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 19,
-        "title": "AI是否已证明黎曼猜想",
-        "url": "https://www.douyin.com/search/AI%E6%98%AF%E5%90%A6%E5%B7%B2%E8%AF%81%E6%98%8E%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3?type=general",
-        "hot": "8178359",
-        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oYl9pamhDIIv9BeRAYFCNU9nrBfsrcAIETgwAA~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=VwML41T6qs6m8RRqKop26wWGWMA%3D&from=3218412987"
+        "title": "黎家盈称祖国是最坚实的靠山",
+        "url": "https://www.douyin.com/search/%E9%BB%8E%E5%AE%B6%E7%9B%88%E7%A7%B0%E7%A5%96%E5%9B%BD%E6%98%AF%E6%9C%80%E5%9D%9A%E5%AE%9E%E7%9A%84%E9%9D%A0%E5%B1%B1?type=general",
+        "hot": "",
+        "cover": ""
       },
       {
         "index": 20,
-        "title": "国内成品油价将迎调整",
-        "url": "https://www.douyin.com/search/%E5%9B%BD%E5%86%85%E6%88%90%E5%93%81%E6%B2%B9%E4%BB%B7%E5%B0%86%E8%BF%8E%E8%B0%83%E6%95%B4?type=general",
-        "hot": "8088649",
-        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/osprLa6KGALzD9GwgIFQArDDpfymfsqEAABACI~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=SkO19D7cM9JoSlPJRcf0VNzKpMI%3D&from=3218412987"
-      },
-      {
-        "index": 21,
-        "title": "盲选对象这块我敢赌一把",
-        "url": "https://www.douyin.com/search/%E7%9B%B2%E9%80%89%E5%AF%B9%E8%B1%A1%E8%BF%99%E5%9D%97%E6%88%91%E6%95%A2%E8%B5%8C%E4%B8%80%E6%8A%8A?type=general",
-        "hot": "7812630",
-        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUwEvf1BAneMiUOAiMAcZEIBBwXngqhBaJvs62~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=htlNewdVHRqkFkqXr%2FjfejUJ%2B5E%3D&from=3218412987"
-      },
-      {
-        "index": 22,
-        "title": "天霸巅峰挑战赛积分断层第一",
-        "url": "https://www.douyin.com/search/%E5%A4%A9%E9%9C%B8%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98%E8%B5%9B%E7%A7%AF%E5%88%86%E6%96%AD%E5%B1%82%E7%AC%AC%E4%B8%80?type=general",
-        "hot": "7791013",
-        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oIgef7CWhABhOLMpt0wG9AMBaCBeAdGJcgtZIM~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=%2F5hJmgeCqPp%2B3b1YvXv%2Fl%2FVnaHo%3D&from=3218412987"
-      },
-      {
-        "index": 23,
-        "title": "是苦是乐这一年都要结束了",
-        "url": "https://www.douyin.com/search/%E6%98%AF%E8%8B%A6%E6%98%AF%E4%B9%90%E8%BF%99%E4%B8%80%E5%B9%B4%E9%83%BD%E8%A6%81%E7%BB%93%E6%9D%9F%E4%BA%86?type=general",
-        "hot": "7776401",
-        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oEyyjBfEGmiEAhgfAg1AUNr9TY97AAjuiIiBAP~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=%2FocK6CKkyUynyBLTv4QQgfNgqi8%3D&from=3218412987"
-      },
-      {
-        "index": 24,
-        "title": "两京十五日抖音追剧团",
-        "url": "https://www.douyin.com/search/%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E6%8A%96%E9%9F%B3%E8%BF%BD%E5%89%A7%E5%9B%A2?type=general",
-        "hot": "7776265",
-        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oMSoyDhFrUAzFfdCBwFEgMDXAAA9lJ0IIOfuDq~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=xzLmcSAwh257SybWMY6B6Tz1jng%3D&from=3218412987"
-      },
-      {
-        "index": 25,
-        "title": "冬天必解冻的心动目的地",
-        "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%BF%85%E8%A7%A3%E5%86%BB%E7%9A%84%E5%BF%83%E5%8A%A8%E7%9B%AE%E7%9A%84%E5%9C%B0?type=general",
-        "hot": "7773863",
-        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQkJICVOIM7vEqGBFDA3IIQD8gSQfehDc8f0To~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=HR5ted8iyzdevkxXZNtpbZT5lnQ%3D&from=3218412987"
-      },
-      {
-        "index": 26,
-        "title": "陈伟霆生日会现场跳嗨了",
-        "url": "https://www.douyin.com/search/%E9%99%88%E4%BC%9F%E9%9C%86%E7%94%9F%E6%97%A5%E4%BC%9A%E7%8E%B0%E5%9C%BA%E8%B7%B3%E5%97%A8%E4%BA%86?type=general",
-        "hot": "7734155",
-        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/okNxBXHI7OHe1pw0GgN4fg6AgABWTHGCeZFJLD~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=puaP3mfxJL%2FbbsLoH3HP%2F%2BPc2Q4%3D&from=3218412987"
-      },
-      {
-        "index": 27,
-        "title": "如果后会友期有萌宠番外",
-        "url": "https://www.douyin.com/search/%E5%A6%82%E6%9E%9C%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%9C%89%E8%90%8C%E5%AE%A0%E7%95%AA%E5%A4%96?type=general",
-        "hot": "7727882",
-        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUh8mdwBNqAdBI6039PAaZn4PiMYxiCEEXFx0~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=oI0WYOAI2PkDm3bqHy6CBmrrxsI%3D&from=3218412987"
-      },
-      {
-        "index": 28,
-        "title": "张家齐妈妈向张家齐道歉",
-        "url": "https://www.douyin.com/search/%E5%BC%A0%E5%AE%B6%E9%BD%90%E5%A6%88%E5%A6%88%E5%90%91%E5%BC%A0%E5%AE%B6%E9%BD%90%E9%81%93%E6%AD%89?type=general",
-        "hot": "7721001",
-        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/owQeBigKIZ1CoyAHIBCzECiK1gCI0AfWxqAOg3~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=YxNv32XiHx62sxe7F2ToDDktGso%3D&from=3218412987"
-      },
-      {
-        "index": 29,
-        "title": "十万狂花婚礼变葬礼虐麻了",
-        "url": "https://www.douyin.com/search/%E5%8D%81%E4%B8%87%E7%8B%82%E8%8A%B1%E5%A9%9A%E7%A4%BC%E5%8F%98%E8%91%AC%E7%A4%BC%E8%99%90%E9%BA%BB%E4%BA%86?type=general",
-        "hot": "7713356",
-        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/ocIPniBPiH7INUwIUigu3QFhA3aBAN9utIywJ~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=alG3z8bS7BTeIJu2qtIQVPVMVvk%3D&from=3218412987"
-      },
-      {
-        "index": 30,
-        "title": "演员方力申破世界纪录",
-        "url": "https://www.douyin.com/search/%E6%BC%94%E5%91%98%E6%96%B9%E5%8A%9B%E7%94%B3%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95?type=general",
-        "hot": "7703671",
-        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/o8IFvwPBlCsIcA6I6aAILnwhvZIxD2BiAY9iQ~noop.jpeg?lk3s=bfd515bb&x-expires=1795428000&x-signature=K%2B6MAe72zEkc7igI6%2BcdL5ICbVU%3D&from=3218412987"
+        "title": "潮汕的年味儿已进入倒计时",
+        "url": "https://www.douyin.com/search/%E6%BD%AE%E6%B1%95%E7%9A%84%E5%B9%B4%E5%91%B3%E5%84%BF%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%80%92%E8%AE%A1%E6%97%B6?type=general",
+        "hot": "",
+        "cover": ""
       }
     ],
     "rednote": [
@@ -361,141 +291,141 @@
     "weibo": [
       {
         "index": 1,
-        "title": "曝青稚榜一送了38w",
-        "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E9%9D%92%E7%A8%9A%E6%A6%9C%E4%B8%80%E9%80%81%E4%BA%8638w",
+        "title": "一元人民币上的贵州女子已经66岁",
+        "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81%E4%B8%8A%E7%9A%84%E8%B4%B5%E5%B7%9E%E5%A5%B3%E5%AD%90%E5%B7%B2%E7%BB%8F66%E5%B2%81",
         "hot": "",
         "cover": ""
       },
       {
         "index": 2,
-        "title": "某部委员工与间谍合作泄密被判死刑",
-        "url": "https://s.weibo.com/weibo?q=%E6%9F%90%E9%83%A8%E5%A7%94%E5%91%98%E5%B7%A5%E4%B8%8E%E9%97%B4%E8%B0%8D%E5%90%88%E4%BD%9C%E6%B3%84%E5%AF%86%E8%A2%AB%E5%88%A4%E6%AD%BB%E5%88%91",
+        "title": "巴基斯坦航天员为何只待5天",
+        "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E4%B8%BA%E4%BD%95%E5%8F%AA%E5%BE%855%E5%A4%A9",
         "hot": "",
         "cover": ""
       },
       {
         "index": 3,
-        "title": "一图解读我国消费市场多元图景",
-        "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%9B%BE%E8%A7%A3%E8%AF%BB%E6%88%91%E5%9B%BD%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E5%A4%9A%E5%85%83%E5%9B%BE%E6%99%AF",
+        "title": "用高水平法治护航新质生产力发展",
+        "url": "https://s.weibo.com/weibo?q=%E7%94%A8%E9%AB%98%E6%B0%B4%E5%B9%B3%E6%B3%95%E6%B2%BB%E6%8A%A4%E8%88%AA%E6%96%B0%E8%B4%A8%E7%94%9F%E4%BA%A7%E5%8A%9B%E5%8F%91%E5%B1%95",
         "hot": "",
         "cover": ""
       },
       {
         "index": 4,
-        "title": "许昌外卖小哥一句脆脆的带火炸鸡",
-        "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E6%98%8C%E5%A4%96%E5%8D%96%E5%B0%8F%E5%93%A5%E4%B8%80%E5%8F%A5%E8%84%86%E8%84%86%E7%9A%84%E5%B8%A6%E7%81%AB%E7%82%B8%E9%B8%A1",
+        "title": "视频播客开麦计划",
+        "url": "https://s.weibo.com/weibo?q=%E8%A7%86%E9%A2%91%E6%92%AD%E5%AE%A2%E5%BC%80%E9%BA%A6%E8%AE%A1%E5%88%92",
         "hot": "",
         "cover": ""
       },
       {
         "index": 5,
-        "title": "treetree的炸鸡外卖火到被迫成为门店",
-        "url": "https://s.weibo.com/weibo?q=treetree%E7%9A%84%E7%82%B8%E9%B8%A1%E5%A4%96%E5%8D%96%E7%81%AB%E5%88%B0%E8%A2%AB%E8%BF%AB%E6%88%90%E4%B8%BA%E9%97%A8%E5%BA%97",
+        "title": "一元人民币上66岁贵州女子回应",
+        "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81%E4%B8%8A66%E5%B2%81%E8%B4%B5%E5%B7%9E%E5%A5%B3%E5%AD%90%E5%9B%9E%E5%BA%94",
         "hot": "",
         "cover": ""
       },
       {
         "index": 6,
-        "title": "人民日报评1991年张大爷烂梗",
-        "url": "https://s.weibo.com/weibo?q=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%841991%E5%B9%B4%E5%BC%A0%E5%A4%A7%E7%88%B7%E7%83%82%E6%A2%97",
+        "title": "张萌根本没有删马天宇",
+        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E8%90%8C%E6%A0%B9%E6%9C%AC%E6%B2%A1%E6%9C%89%E5%88%A0%E9%A9%AC%E5%A4%A9%E5%AE%87",
         "hot": "",
         "cover": ""
       },
       {
         "index": 7,
-        "title": "官方通报百万粉丝主播被指私闯果园",
-        "url": "https://s.weibo.com/weibo?q=%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E7%99%BE%E4%B8%87%E7%B2%89%E4%B8%9D%E4%B8%BB%E6%92%AD%E8%A2%AB%E6%8C%87%E7%A7%81%E9%97%AF%E6%9E%9C%E5%9B%AD",
+        "title": "女友去世后小伙身亡遗体已找到",
+        "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%8F%8B%E5%8E%BB%E4%B8%96%E5%90%8E%E5%B0%8F%E4%BC%99%E8%BA%AB%E4%BA%A1%E9%81%97%E4%BD%93%E5%B7%B2%E6%89%BE%E5%88%B0",
         "hot": "",
         "cover": ""
       },
       {
         "index": 8,
-        "title": "行李箱也能自己上楼了",
-        "url": "https://s.weibo.com/weibo?q=%E8%A1%8C%E6%9D%8E%E7%AE%B1%E4%B9%9F%E8%83%BD%E8%87%AA%E5%B7%B1%E4%B8%8A%E6%A5%BC%E4%BA%86",
+        "title": "红果AI短剧已经进化到这种水平了",
+        "url": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9CAI%E7%9F%AD%E5%89%A7%E5%B7%B2%E7%BB%8F%E8%BF%9B%E5%8C%96%E5%88%B0%E8%BF%99%E7%A7%8D%E6%B0%B4%E5%B9%B3%E4%BA%86",
         "hot": "",
         "cover": ""
       },
       {
         "index": 9,
-        "title": "厉娜 拍完了然后放我回家",
-        "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%20%E6%8B%8D%E5%AE%8C%E4%BA%86%E7%84%B6%E5%90%8E%E6%94%BE%E6%88%91%E5%9B%9E%E5%AE%B6",
+        "title": "法令纹女王把许飞解读成精神男人",
+        "url": "https://s.weibo.com/weibo?q=%E6%B3%95%E4%BB%A4%E7%BA%B9%E5%A5%B3%E7%8E%8B%E6%8A%8A%E8%AE%B8%E9%A3%9E%E8%A7%A3%E8%AF%BB%E6%88%90%E7%B2%BE%E7%A5%9E%E7%94%B7%E4%BA%BA",
         "hot": "",
         "cover": ""
       },
       {
         "index": 10,
-        "title": "两京十五日第7集封神",
-        "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E7%AC%AC7%E9%9B%86%E5%B0%81%E7%A5%9E",
+        "title": "26岁设计师猝死办公室未认定工伤",
+        "url": "https://s.weibo.com/weibo?q=26%E5%B2%81%E8%AE%BE%E8%AE%A1%E5%B8%88%E7%8C%9D%E6%AD%BB%E5%8A%9E%E5%85%AC%E5%AE%A4%E6%9C%AA%E8%AE%A4%E5%AE%9A%E5%B7%A5%E4%BC%A4",
         "hot": "",
         "cover": ""
       },
       {
         "index": 11,
-        "title": "A股",
-        "url": "https://s.weibo.com/weibo?q=A%E8%82%A1",
+        "title": "张雪计划年底给所有员工发1瓶茅台",
+        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9B%AA%E8%AE%A1%E5%88%92%E5%B9%B4%E5%BA%95%E7%BB%99%E6%89%80%E6%9C%89%E5%91%98%E5%B7%A5%E5%8F%911%E7%93%B6%E8%8C%85%E5%8F%B0",
         "hot": "",
         "cover": ""
       },
       {
         "index": 12,
-        "title": "除了李惠利被镜头切到的艺人都如临大敌",
-        "url": "https://s.weibo.com/weibo?q=%E9%99%A4%E4%BA%86%E6%9D%8E%E6%83%A0%E5%88%A9%E8%A2%AB%E9%95%9C%E5%A4%B4%E5%88%87%E5%88%B0%E7%9A%84%E8%89%BA%E4%BA%BA%E9%83%BD%E5%A6%82%E4%B8%B4%E5%A4%A7%E6%95%8C",
+        "title": "何炅 内娱12月最忙之人",
+        "url": "https://s.weibo.com/weibo?q=%E4%BD%95%E7%82%85%20%E5%86%85%E5%A8%B112%E6%9C%88%E6%9C%80%E5%BF%99%E4%B9%8B%E4%BA%BA",
         "hot": "",
         "cover": ""
       },
       {
         "index": 13,
-        "title": "向芷不愧是向家的团宠",
-        "url": "https://s.weibo.com/weibo?q=%E5%90%91%E8%8A%B7%E4%B8%8D%E6%84%A7%E6%98%AF%E5%90%91%E5%AE%B6%E7%9A%84%E5%9B%A2%E5%AE%A0",
+        "title": "王力宏李靓蕾出庭",
+        "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%9D%8E%E9%9D%93%E8%95%BE%E5%87%BA%E5%BA%AD",
         "hot": "",
         "cover": ""
       },
       {
         "index": 14,
-        "title": "胡烨韬 王政熊是谁啊",
-        "url": "https://s.weibo.com/weibo?q=%E8%83%A1%E7%83%A8%E9%9F%AC%20%E7%8E%8B%E6%94%BF%E7%86%8A%E6%98%AF%E8%B0%81%E5%95%8A",
+        "title": "曝后续节目文吉儿将彻底不会出现",
+        "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%90%8E%E7%BB%AD%E8%8A%82%E7%9B%AE%E6%96%87%E5%90%89%E5%84%BF%E5%B0%86%E5%BD%BB%E5%BA%95%E4%B8%8D%E4%BC%9A%E5%87%BA%E7%8E%B0",
         "hot": "",
         "cover": ""
       },
       {
         "index": 15,
-        "title": "难道当了爱豆就要一辈子单身吗",
-        "url": "https://s.weibo.com/weibo?q=%E9%9A%BE%E9%81%93%E5%BD%93%E4%BA%86%E7%88%B1%E8%B1%86%E5%B0%B1%E8%A6%81%E4%B8%80%E8%BE%88%E5%AD%90%E5%8D%95%E8%BA%AB%E5%90%97",
+        "title": "曝杜海涛沈梦辰没办婚礼的原因",
+        "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E6%9D%9C%E6%B5%B7%E6%B6%9B%E6%B2%88%E6%A2%A6%E8%BE%B0%E6%B2%A1%E5%8A%9E%E5%A9%9A%E7%A4%BC%E7%9A%84%E5%8E%9F%E5%9B%A0",
         "hot": "",
         "cover": ""
       },
       {
         "index": 16,
-        "title": "高校鸭子被撞死司机道歉",
-        "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E6%A0%A1%E9%B8%AD%E5%AD%90%E8%A2%AB%E6%92%9E%E6%AD%BB%E5%8F%B8%E6%9C%BA%E9%81%93%E6%AD%89",
+        "title": "两女子诬告强奸被判实刑",
+        "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E5%A5%B3%E5%AD%90%E8%AF%AC%E5%91%8A%E5%BC%BA%E5%A5%B8%E8%A2%AB%E5%88%A4%E5%AE%9E%E5%88%91",
         "hot": "",
         "cover": ""
       },
       {
         "index": 17,
-        "title": "做家教感受到了世界的参差",
-        "url": "https://s.weibo.com/weibo?q=%E5%81%9A%E5%AE%B6%E6%95%99%E6%84%9F%E5%8F%97%E5%88%B0%E4%BA%86%E4%B8%96%E7%95%8C%E7%9A%84%E5%8F%82%E5%B7%AE",
+        "title": "茅台回应张雪",
+        "url": "https://s.weibo.com/weibo?q=%E8%8C%85%E5%8F%B0%E5%9B%9E%E5%BA%94%E5%BC%A0%E9%9B%AA",
         "hot": "",
         "cover": ""
       },
       {
         "index": 18,
-        "title": "青稚夺冠后直播热度",
-        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E5%A4%BA%E5%86%A0%E5%90%8E%E7%9B%B4%E6%92%AD%E7%83%AD%E5%BA%A6",
+        "title": "奈雪创始人夫妇被传资不抵税",
+        "url": "https://s.weibo.com/weibo?q=%E5%A5%88%E9%9B%AA%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A4%AB%E5%A6%87%E8%A2%AB%E4%BC%A0%E8%B5%84%E4%B8%8D%E6%8A%B5%E7%A8%8E",
         "hot": "",
         "cover": ""
       },
       {
         "index": 19,
-        "title": "时代少年团新歌上线",
-        "url": "https://s.weibo.com/weibo?q=%E6%97%B6%E4%BB%A3%E5%B0%91%E5%B9%B4%E5%9B%A2%E6%96%B0%E6%AD%8C%E4%B8%8A%E7%BA%BF",
+        "title": "许飞最严厉的母亲 法王",
+        "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E6%9C%80%E4%B8%A5%E5%8E%89%E7%9A%84%E6%AF%8D%E4%BA%B2%20%E6%B3%95%E7%8E%8B",
         "hot": "",
         "cover": ""
       },
       {
         "index": 20,
-        "title": "张雪回应给外卖员做电摩",
-        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9B%AA%E5%9B%9E%E5%BA%94%E7%BB%99%E5%A4%96%E5%8D%96%E5%91%98%E5%81%9A%E7%94%B5%E6%91%A9",
+        "title": "广东接连诞生2个哪吒宝宝",
+        "url": "https://s.weibo.com/weibo?q=%E5%B9%BF%E4%B8%9C%E6%8E%A5%E8%BF%9E%E8%AF%9E%E7%94%9F2%E4%B8%AA%E5%93%AA%E5%90%92%E5%AE%9D%E5%AE%9D",
         "hot": "",
         "cover": ""
       }
@@ -503,141 +433,141 @@
     "zhihu": [
       {
         "index": 1,
-        "title": "方力申耗时 8 小时 37 分 24 秒从香港游到澳门破吉尼斯纪录，完成这样的挑战难度有多大？",
-        "url": "https://www.zhihu.com/question/2107848989819326753",
+        "title": "阿斯麦 CEO 提出对华出售老一代设备保代差延缓中国自研，这一逻辑站得住脚吗？",
+        "url": "https://www.zhihu.com/question/2110045059974426625",
         "hot": "",
         "cover": ""
       },
       {
         "index": 2,
-        "title": "在黎曼猜想被声称证明后，如何理解袁新意所说的「或许我们高估了黎曼猜想的难度」？",
-        "url": "https://www.zhihu.com/question/2107618428508792525",
+        "title": "怎么看搜狐张朝阳再表示「有点庆幸搜狐没做大模型，这个钱是烧不完的」？对搜狐而言不入局大模型是好选择吗？",
+        "url": "https://www.zhihu.com/question/2110361214081618275",
         "hot": "",
         "cover": ""
       },
       {
         "index": 3,
-        "title": "编剧芦苇评价《给阿嬷的情书》是合格水准，但很难成为经典，劣币驱逐良币时代是良心之作，怎样理解这一说法？",
-        "url": "https://www.zhihu.com/question/2107906248599234133",
+        "title": "长崎核爆资料馆启动把南京大屠杀改称「南京事件」，如何看待这一举动？",
+        "url": "https://www.zhihu.com/question/2110050858050311311",
         "hot": "",
         "cover": ""
       },
       {
         "index": 4,
-        "title": "主播私闯果园直播带货糟蹋近200斤苹果，官方通报其系误入，相关损失应如何认定和赔偿？",
-        "url": "https://www.zhihu.com/question/2107832519722791972",
+        "title": "韩国主播展开iPhoneDuo时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？",
+        "url": "https://www.zhihu.com/question/2110293899809920117",
         "hot": "",
         "cover": ""
       },
       {
         "index": 5,
-        "title": "张水华黄石马拉松破个人纪录夺冠，6周连跑6场获5冠1亚，如何评价她的表现？",
-        "url": "https://www.zhihu.com/question/2107832295511913619",
+        "title": "网传 RSA 已被 OpenAI 与 Anthropic 攻破，该传闻可信度如何？",
+        "url": "https://www.zhihu.com/question/2109395585832858299",
         "hot": "",
         "cover": ""
       },
       {
         "index": 6,
-        "title": "27岁庞众望完成博士论文答辩，即将从清华毕业，未来有望朝什么方向发展？他的求学之路给我们什么启示？",
-        "url": "https://www.zhihu.com/question/2107184597846975042",
+        "title": "国考最热岗位竞争超6000比1，另有多个职位无人报名，为啥报考热度差距悬殊？哪些因素决定岗位报考热度？",
+        "url": "https://www.zhihu.com/question/2110370566209103470",
         "hot": "",
         "cover": ""
       },
       {
         "index": 7,
-        "title": "如何看待曝 Tarzan 向 AL 提出解约？若Tarzan离队成功将会对AL产生哪些影响？",
-        "url": "https://www.zhihu.com/question/2107535407227172231",
+        "title": "如何评价问界M9疑似使用圆线电机惹争议，而几万元比亚迪海鸥已经用上扁线，圆线和扁线两者有什么区别？",
+        "url": "https://www.zhihu.com/question/2109236976251621892",
         "hot": "",
         "cover": ""
       },
       {
         "index": 8,
-        "title": "芜湖一住户割断高空作业工人安全绳，警方正在侦办，该住户需承担哪些法律责任？",
-        "url": "https://www.zhihu.com/question/2105992057642865192",
+        "title": "国务院国资委要求央企对产能过剩低价竞争板块坚决合并精简，这类整合落地需重点关注哪些问题？",
+        "url": "https://www.zhihu.com/question/2109674559091762664",
         "hot": "",
         "cover": ""
       },
       {
         "index": 9,
-        "title": "2026年乒乓球德甲联赛第九轮，樊振东1：3负于约内斯库，怎么评价本场比赛？",
-        "url": "https://www.zhihu.com/question/2107985884800984526",
+        "title": "为什么古人相信水银、明矾、硫磺等物质可以炼出长生不老药？",
+        "url": "https://www.zhihu.com/question/314302015",
         "hot": "",
         "cover": ""
       },
       {
         "index": 10,
-        "title": "为什么大便之前体重和大便之后的体重一样？难道排泄物没有重量吗？",
-        "url": "https://www.zhihu.com/question/2105195950671245354",
+        "title": "为什么南方人喜欢开窗通风，即使是在最冷的冬天？",
+        "url": "https://www.zhihu.com/question/68619237",
         "hot": "",
         "cover": ""
       },
       {
         "index": 11,
-        "title": "日媒逐帧解析高市早苗遭特朗普无视，直呼耻辱，为何日本对此如此破防？反映了日本舆论对日美互动怎样的心态？",
-        "url": "https://www.zhihu.com/question/2107806853543322888",
+        "title": "12月初全国多地将迎大回暖，湖北、湖南等地最高气温将超30℃，本轮回暖强度为何这么大？这正常吗？",
+        "url": "https://www.zhihu.com/question/2110102151867454603",
         "hot": "",
         "cover": ""
       },
       {
         "index": 12,
-        "title": "刘若川院士谈黎曼猜想证明，称「数学研究进入工业化时代」，如何理解他的这一论断？",
-        "url": "https://www.zhihu.com/question/2107941904419484943",
+        "title": "如何看待电视剧《两京十五日》播出后，朱亚文版的朱瞻基火了？",
+        "url": "https://www.zhihu.com/question/2109578734303037434",
         "hot": "",
         "cover": ""
       },
       {
         "index": 13,
-        "title": "DeepSeek 推出限额规则，不少重度免费用户主动求付费保留长对话，这暴露出哪些行业现实问题？",
-        "url": "https://www.zhihu.com/question/2107183345205626254",
+        "title": "霍启山晒与娜然合影官宣恋情，对此你有哪些想说的？",
+        "url": "https://www.zhihu.com/question/2110108915320841136",
         "hot": "",
         "cover": ""
       },
       {
         "index": 14,
-        "title": "户均 2.52 人开发商却主推三居，为什么现在 89 平方米刚需户型重新走热？",
-        "url": "https://www.zhihu.com/question/2107410857026234017",
+        "title": "AI 是不是让大家智力平权了？",
+        "url": "https://www.zhihu.com/question/2099445636198409251",
         "hot": "",
         "cover": ""
       },
       {
         "index": 15,
-        "title": "如何看待母亲拒送8岁女儿上学遭起诉，自称替人类示范在家教育，结果女儿连自己名字都写错、语文仅考6分？",
-        "url": "https://www.zhihu.com/question/2107787943242896234",
+        "title": "状元为什么非要挤翰林院啊？",
+        "url": "https://www.zhihu.com/question/8518187985",
         "hot": "",
         "cover": ""
       },
       {
         "index": 16,
-        "title": "张家齐妈妈按女儿要求写下400字反思并道歉，承认自己太唠叨，一次道歉能修复长期疏远的亲子关系吗？",
-        "url": "https://www.zhihu.com/question/2107891385890071211",
+        "title": "如何看待11月29日结束的西班牙大选，右翼联盟获半数以上席位？",
+        "url": "https://www.zhihu.com/question/2110654491099919536",
         "hot": "",
         "cover": ""
       },
       {
         "index": 17,
-        "title": "如何评价 Google 发布的 Gemini 4 Neon？",
-        "url": "https://www.zhihu.com/question/2106628033834767756",
+        "title": "‌河南洛宁投资2800万建饮水工程，完工却没水喝，湖南新化也有类似情况，两地成立调查组，具体情况如何？",
+        "url": "https://www.zhihu.com/question/2110667449498428765",
         "hot": "",
         "cover": ""
       },
       {
         "index": 18,
-        "title": "歼-10C 首次挂载改进型俄制重型打击导弹，这一搭配能带来哪些作战优势？",
-        "url": "https://www.zhihu.com/question/2105946747533006374",
+        "title": "怎么看马斯克也透露，从多处听闻 RSA 2048 被 AI 攻破了，有什么影响？",
+        "url": "https://www.zhihu.com/question/2110645751722386328",
         "hot": "",
         "cover": ""
       },
       {
         "index": 19,
-        "title": "海贼王1199话更新，如何看待路飞对队友出手？",
-        "url": "https://www.zhihu.com/question/2106795927608608695",
+        "title": "网友提出民间可移植《GTA6》，R 星可能取消官方 PC 版，该说法有依据吗？",
+        "url": "https://www.zhihu.com/question/2109449033815278994",
         "hot": "",
         "cover": ""
       },
       {
         "index": 20,
-        "title": "如何评价佟丽娅、王皓主演的喜剧电影《我没错！》？",
-        "url": "https://www.zhihu.com/question/2104633342549300485",
+        "title": "南开大学「过日子课」走红，地大近 3000 名大学生比拼刷墙做饭，这类劳育课程是否值得推广？",
+        "url": "https://www.zhihu.com/question/2109963313882861703",
         "hot": "",
         "cover": ""
       }
@@ -646,449 +576,449 @@
   "bgm": {
     "list": [
       {
-        "name": "《若月亮没来》- 王宇宙Leto/乔浚丞",
-        "mood": "治愈/走心",
-        "scene": "租客故事：沪漂应届生深夜加班回公寓，窗外灯火与月亮空镜",
-        "hot": "本周抖音+135%，网易云飙升榜TOP5",
-        "search_key": "若月亮没来 王宇宙Leto"
-      },
-      {
-        "name": "《APT.》- ROSÉ & Bruno Mars",
-        "mood": "节奏/魔性",
-        "scene": "房源快剪卡点：地铁口公寓开门瞬间、公区健身房快切",
-        "hot": "热歌榜TOP1，抖音翻拍挑战+320%",
-        "search_key": "APT ROSÉ Bruno Mars"
-      },
-      {
-        "name": "《跳楼机》- LBI利比",
-        "mood": "走心/情绪",
-        "scene": "租房账单盘点：年底算账、押一付一对比整租的落差感",
-        "hot": "本周抖音+98%，情感类视频使用量TOP3",
-        "search_key": "跳楼机 LBI利比"
-      },
-      {
-        "name": "《春不晚》- 平生不晚",
-        "mood": "治愈/古风",
-        "scene": "冬日保暖改造：阳光房、飘窗软装、暖色调灯光氛围展示",
-        "hot": "本周抖音+76%，红书家居改造热门配乐",
-        "search_key": "春不晚 平生不晚"
-      },
-      {
-        "name": "《Love Story》- Taylor Swift",
-        "mood": "氛围/浪漫",
-        "scene": "情侣看房：两人牵手走进一居室、签合同对视微笑",
-        "hot": "热歌榜常青，本周情侣类视频使用+45%",
-        "search_key": "Love Story Taylor Swift"
-      },
-      {
-        "name": "《悬溺》- 葛东琪",
-        "mood": "氛围/卡点",
-        "scene": "房源快剪：镜头从走廊推进到房间，转场卡重拍",
-        "hot": "抖音经典卡点BGM，本周+52%",
-        "search_key": "悬溺 葛东琪"
-      },
-      {
-        "name": "《好运来》- 祖海",
-        "mood": "搞笑/喜庆",
-        "scene": "价格攻略：年底续约优惠、抽奖送免租，反差喜庆开场",
-        "hot": "本周抖音+210%，年底促销类视频爆款BGM",
-        "search_key": "好运来 祖海"
-      },
-      {
-        "name": "《Faded》- Alan Walker",
-        "mood": "节奏/电音",
-        "scene": "公区展示：健身房、社交公区、夜景灯光快剪",
-        "hot": "热歌榜TOP10，本周+38%",
-        "search_key": "Faded Alan Walker"
-      },
-      {
-        "name": "《晴天》- 周杰伦",
-        "mood": "治愈/复古",
-        "scene": "采光好房源：冬日阳光洒进房间、窗边咖啡慢镜头",
-        "hot": "怀旧热歌榜TOP2，本周+60%",
-        "search_key": "晴天 周杰伦"
-      },
-      {
-        "name": "《孤勇者》- 陈奕迅",
-        "mood": "走心/励志",
-        "scene": "打工人故事：早高峰地铁、深夜加班回公寓的坚持",
-        "hot": "抖音励志类TOP5，本周+42%",
-        "search_key": "孤勇者 陈奕迅"
-      },
-      {
-        "name": "《小城夏天》- LBI利比",
-        "mood": "治愈/轻快",
-        "scene": "搬入新居：开箱整理、宠物在房间跑动、生活感镜头",
-        "hot": "本周抖音+55%，生活记录类热门",
-        "search_key": "小城夏天 LBI利比"
-      },
-      {
-        "name": "《Bones》- Imagine Dragons",
-        "mood": "卡点/燃",
-        "scene": "房源快剪：多套房源0.5秒切换，配合重低音鼓点",
-        "hot": "抖音卡点榜TOP3，本周+88%",
-        "search_key": "Bones Imagine Dragons"
-      },
-      {
-        "name": "《乌梅子酱》- 李荣浩",
-        "mood": "甜/氛围",
-        "scene": "情侣租客：一起做饭、沙发依偎、签租房合同",
-        "hot": "热歌榜常青，本周+33%",
-        "search_key": "乌梅子酱 李荣浩"
-      },
-      {
-        "name": "《起风了》- 买辣椒也用券",
-        "mood": "走心/治愈",
-        "scene": "年终盘点：一年搬家三次、最终找到满意公寓的回顾",
-        "hot": "网易云热歌榜TOP8，本周+47%",
-        "search_key": "起风了 买辣椒也用券"
-      },
-      {
-        "name": "《Ditto》- NewJeans",
-        "mood": "复古/氛围",
-        "scene": "公寓公区：咖啡角、自习区、复古滤镜慢镜头",
-        "hot": "本周抖音+72%，复古风热门BGM",
-        "search_key": "Ditto NewJeans"
-      },
-      {
-        "name": "《倍儿爽》- 大张伟",
-        "mood": "搞笑/魔性",
-        "scene": "反差吐槽：看房前幻想vs实际房源，踩坑对比",
-        "hot": "本周抖音+120%，搞笑类翻拍热门",
-        "search_key": "倍儿爽 大张伟"
-      },
-      {
-        "name": "《River Flows in You》- Yiruma",
-        "mood": "纯音乐/治愈",
-        "scene": "装修展示：原木风房间、窗帘飘动、细节特写慢镜头",
-        "hot": "纯音乐榜TOP5，本周+40%",
-        "search_key": "River Flows in You Yiruma"
-      },
-      {
-        "name": "《麒麟》- 早安",
-        "mood": "节奏/说唱",
-        "scene": "价格攻略：快速口播租金对比、民用水电算账卡点",
-        "hot": "抖音说唱榜TOP4，本周+65%",
-        "search_key": "麒麟 早安"
-      },
-      {
-        "name": "《雪落下的声音》- 陆虎",
-        "mood": "氛围/冬日",
-        "scene": "冬日保暖改造：暖气片、毛毯、热红酒特写",
-        "hot": "本周抖音+58%，冬季氛围类热门",
-        "search_key": "雪落下的声音 陆虎"
-      },
-      {
-        "name": "《Magnetic》- ILLIT",
+        "name": "《大宋舞王丝滑摇》- 抖音热梗原声",
         "mood": "魔性/卡点",
-        "scene": "房源快剪：开门、转身、手指镜头卡点切换房间",
-        "hot": "本周抖音+150%，卡点挑战爆款",
-        "search_key": "Magnetic ILLIT"
+        "scene": "房源快剪卡点/公区健身器材展示",
+        "hot": "抖音热榜TOP8，本周+215%",
+        "search_key": "大宋舞王 丝滑摇"
+      },
+      {
+        "name": "《神舟二十三号返回》- 央视新闻原声",
+        "mood": "氛围/燃",
+        "scene": "年终盘点/租客搬入新居仪式感",
+        "hot": "抖音热榜TOP6，本周+180%",
+        "search_key": "神舟二十三号 返回 原声"
+      },
+      {
+        "name": "《海鸥雨》- 小红书旅行博主热推BGM",
+        "mood": "治愈/氛围",
+        "scene": "房源采光展示/阳台看海鸥雨",
+        "hot": "小红书话题903w播放，本周+150%",
+        "search_key": "海鸥雨 BGM"
+      },
+      {
+        "name": "《日照金山》- 旅行博主纯音乐",
+        "mood": "治愈/走心",
+        "scene": "房源窗外风景/冬日暖阳",
+        "hot": "小红书话题871w播放，本周+140%",
+        "search_key": "日照金山 纯音乐"
+      },
+      {
+        "name": "《赛里木湖》- 旅行Vlog原声",
+        "mood": "氛围/治愈",
+        "scene": "房源周边环境/湖景房",
+        "hot": "小红书话题783w播放，本周+130%",
+        "search_key": "赛里木湖 BGM"
+      },
+      {
+        "name": "《古诗词里的中国》- 国风纪录片原声",
+        "mood": "复古/走心",
+        "scene": "房源文化氛围/老洋房改造",
+        "hot": "小红书话题934w播放，本周+120%",
+        "search_key": "古诗词里的中国 原声"
+      },
+      {
+        "name": "《奶香爆米花馒头》- 美食博主原声",
+        "mood": "搞笑/魔性",
+        "scene": "租房美食教程/厨房展示",
+        "hot": "小红书话题716w播放，本周+110%",
+        "search_key": "奶香爆米花馒头 BGM"
+      },
+      {
+        "name": "《拼豆作画》- 手工博主热推",
+        "mood": "治愈/解压",
+        "scene": "租房手工DIY/装饰展示",
+        "hot": "小红书话题749w播放，本周+100%",
+        "search_key": "拼豆作画 BGM"
+      },
+      {
+        "name": "《万能旅行拍照姿势》- 旅行博主原声",
+        "mood": "节奏/欢快",
+        "scene": "情侣看房/拍照打卡",
+        "hot": "小红书话题947w播放，本周+95%",
+        "search_key": "万能旅行拍照姿势 BGM"
+      },
+      {
+        "name": "《家庭旅行打副本》- 搞笑Vlog原声",
+        "mood": "搞笑/反差",
+        "scene": "租客故事/家庭看房",
+        "hot": "小红书话题737w播放，本周+90%",
+        "search_key": "家庭旅行打副本 BGM"
+      },
+      {
+        "name": "《长三角一体化》- 新闻联播原声",
+        "mood": "氛围/大气",
+        "scene": "年终盘点/城市发展",
+        "hot": "抖音热榜TOP3，本周+85%",
+        "search_key": "长三角一体化 原声"
+      },
+      {
+        "name": "《桑托斯压哨绝杀》- NBA原声",
+        "mood": "燃/卡点",
+        "scene": "房源快剪/运动公区",
+        "hot": "抖音热榜TOP4，本周+80%",
+        "search_key": "桑托斯 绝杀 原声"
+      },
+      {
+        "name": "《中国男篮致歉》- 体育新闻原声",
+        "mood": "走心/励志",
+        "scene": "租客故事/奋斗打工人",
+        "hot": "抖音热榜TOP5，本周+75%",
+        "search_key": "中国男篮 致歉 原声"
+      },
+      {
+        "name": "《航天员出舱抬着走》- 科普原声",
+        "mood": "科普/趣味",
+        "scene": "租房知识科普/搬家技巧",
+        "hot": "抖音热榜TOP7，本周+70%",
+        "search_key": "航天员出舱 抬着走 原声"
+      },
+      {
+        "name": "《金正恩将访华》- 时政新闻原声",
+        "mood": "氛围/严肃",
+        "scene": "年终盘点/国际视野",
+        "hot": "抖音热榜TOP1，本周+65%",
+        "search_key": "金正恩 访华 原声"
+      },
+      {
+        "name": "《巴基斯坦航天员出舱》- 国际新闻原声",
+        "mood": "氛围/友好",
+        "scene": "国际租客故事/多元社区",
+        "hot": "抖音热榜TOP2，本周+60%",
+        "search_key": "巴基斯坦航天员 出舱 原声"
+      },
+      {
+        "name": "《蒸馒头教程》- 美食博主原声",
+        "mood": "治愈/生活",
+        "scene": "租房厨房展示/冬日暖食",
+        "hot": "小红书话题716w播放，本周+55%",
+        "search_key": "蒸馒头 教程 BGM"
+      },
+      {
+        "name": "《河南古诗词》- 文化博主原声",
+        "mood": "复古/文化",
+        "scene": "房源文化底蕴/老城改造",
+        "hot": "小红书话题727w播放，本周+50%",
+        "search_key": "河南古诗词 BGM"
+      },
+      {
+        "name": "《海鸥雨纯音乐》- 治愈系钢琴",
+        "mood": "治愈/放松",
+        "scene": "房源采光/阳台风景",
+        "hot": "小红书话题903w播放，本周+45%",
+        "search_key": "海鸥雨 纯音乐"
+      },
+      {
+        "name": "《日照金山氛围版》- 旅行博主热推",
+        "mood": "氛围/壮阔",
+        "scene": "房源视野/城市天际线",
+        "hot": "小红书话题871w播放，本周+40%",
+        "search_key": "日照金山 氛围版"
       }
     ],
     "sfx_list": [
       {
-        "name": "《甄嬛传》臣妾做不到啊",
+        "name": "《大宋舞王丝滑摇》魔性笑声",
+        "source": "抖音网红",
+        "scene": "反差吐槽开场/公区健身搞笑",
+        "search_key": "大宋舞王 丝滑摇 笑声"
+      },
+      {
+        "name": "《神舟返回》倒计时音效",
         "source": "影视台词",
-        "scene": "反差吐槽开场：预算3000看房 vs 实际价格",
-        "search_key": "臣妾做不到啊 音效"
+        "scene": "年终盘点倒计时/续约优惠倒计时",
+        "search_key": "神舟返回 倒计时 音效"
       },
       {
-        "name": "好日子喜庆开头",
-        "source": "经典BGM",
-        "scene": "价格攻略：年底续约优惠、抽免租福利开场",
-        "search_key": "好日子 喜庆 音效"
-      },
-      {
-        "name": "噔噔噔噔（悬念揭晓）",
-        "source": "经典BGM",
-        "scene": "房源快剪：推开门揭晓房间全貌",
-        "search_key": "噔噔噔噔 悬念 音效"
-      },
-      {
-        "name": "乌鸦飞过（尴尬）",
+        "name": "《海鸥雨》海鸥叫声",
         "source": "网络热梗",
-        "scene": "踩坑吐槽：看房遇到奇葩户型、隔断房",
-        "search_key": "乌鸦飞过 尴尬 音效"
+        "scene": "房源阳台风景/海边公寓",
+        "search_key": "海鸥雨 海鸥 叫声"
       },
       {
-        "name": "金币掉落（收钱）",
+        "name": "《日照金山》震撼音效",
+        "source": "经典BGM",
+        "scene": "房源采光展示/冬日暖阳",
+        "search_key": "日照金山 震撼 音效"
+      },
+      {
+        "name": "《赛里木湖》水声",
+        "source": "网络热梗",
+        "scene": "房源周边环境/湖景房",
+        "search_key": "赛里木湖 水声 音效"
+      },
+      {
+        "name": "《古诗词里的中国》古风转场",
+        "source": "影视台词",
+        "scene": "房源文化氛围/老洋房改造",
+        "search_key": "古诗词 古风 转场 音效"
+      },
+      {
+        "name": "《奶香爆米花馒头》爆米花声",
+        "source": "抖音网红",
+        "scene": "租房美食教程/厨房展示",
+        "search_key": "爆米花 声 音效"
+      },
+      {
+        "name": "《拼豆作画》拼豆声",
+        "source": "网络热梗",
+        "scene": "租房手工DIY/装饰展示",
+        "search_key": "拼豆 声 音效"
+      },
+      {
+        "name": "《万能旅行拍照姿势》快门声",
+        "source": "抖音网红",
+        "scene": "情侣看房/拍照打卡",
+        "search_key": "快门 声 音效"
+      },
+      {
+        "name": "《家庭旅行打副本》游戏音效",
         "source": "游戏梗",
-        "scene": "价格攻略：押一付一、民用水电省钱算账",
-        "search_key": "金币掉落 音效"
+        "scene": "租客故事/家庭看房",
+        "search_key": "游戏 副本 音效"
       },
       {
-        "name": "心跳加速（紧张）",
+        "name": "《长三角一体化》新闻片头",
         "source": "经典BGM",
-        "scene": "情侣看房：签合同前紧张、抢房倒计时",
-        "search_key": "心跳加速 紧张 音效"
+        "scene": "年终盘点/城市发展",
+        "search_key": "新闻 片头 音效"
       },
       {
-        "name": "啊？(疑惑) - 抖音网红",
+        "name": "《桑托斯绝杀》篮球刷网声",
         "source": "抖音网红",
-        "scene": "反差对比：中介报价 vs 实际租金",
-        "search_key": "啊 疑惑 音效"
+        "scene": "房源快剪/运动公区",
+        "search_key": "篮球 刷网 声 音效"
       },
       {
-        "name": "叮咚（门铃）",
+        "name": "《中国男篮致歉》叹气声",
+        "source": "影视台词",
+        "scene": "租房心酸系列/踩坑吐槽",
+        "search_key": "叹气 声 音效"
+      },
+      {
+        "name": "《航天员出舱抬着走》机械音",
+        "source": "影视台词",
+        "scene": "租房知识科普/搬家技巧",
+        "search_key": "机械 音 音效"
+      },
+      {
+        "name": "《金正恩访华》礼炮声",
         "source": "经典BGM",
-        "scene": "搬入新居：开门瞬间、外卖送到公寓",
-        "search_key": "叮咚 门铃 音效"
+        "scene": "年终盘点/国际视野",
+        "search_key": "礼炮 声 音效"
       },
       {
-        "name": "哇哦（惊叹） - 抖音网红",
-        "source": "抖音网红",
-        "scene": "房源快剪：展示采光好、公区健身房",
-        "search_key": "哇哦 惊叹 音效"
-      },
-      {
-        "name": "裂开（崩溃）",
+        "name": "《巴基斯坦航天员出舱》欢呼声",
         "source": "网络热梗",
-        "scene": "租房心酸系列：遇到黑中介、押金不退",
-        "search_key": "裂开 崩溃 音效"
+        "scene": "国际租客故事/多元社区",
+        "search_key": "欢呼 声 音效"
       },
       {
-        "name": "数钱声（点钞）",
+        "name": "《蒸馒头教程》蒸笼声",
+        "source": "抖音网红",
+        "scene": "租房厨房展示/冬日暖食",
+        "search_key": "蒸笼 声 音效"
+      },
+      {
+        "name": "《河南古诗词》古琴声",
         "source": "经典BGM",
-        "scene": "价格攻略：年底账单盘点、省下多少钱",
-        "search_key": "数钱 点钞 音效"
+        "scene": "房源文化底蕴/老城改造",
+        "search_key": "古琴 声 音效"
       },
       {
-        "name": "喵喵叫（宠物）",
+        "name": "《海鸥雨纯音乐》海浪声",
         "source": "网络热梗",
-        "scene": "宠物友好：猫咪在公寓跑动、宠物公区",
-        "search_key": "喵喵叫 宠物 音效"
+        "scene": "房源采光/阳台风景",
+        "search_key": "海浪 声 音效"
       },
       {
-        "name": "快门声（拍照）",
-        "source": "经典BGM",
-        "scene": "房源快剪：拍照记录房间、打卡公区",
-        "search_key": "快门声 拍照 音效"
-      },
-      {
-        "name": "倒计时（滴答）",
-        "source": "经典BGM",
-        "scene": "价格攻略：限时优惠、续约倒计时",
-        "search_key": "倒计时 滴答 音效"
-      },
-      {
-        "name": "哦吼（起哄） - 抖音网红",
-        "source": "抖音网红",
-        "scene": "情侣互动：男友看到健身房、女友看到衣帽间",
-        "search_key": "哦吼 起哄 音效"
-      },
-      {
-        "name": "玻璃碎（震惊）",
-        "source": "经典BGM",
-        "scene": "反差吐槽：看到租金便宜但隐藏费用",
-        "search_key": "玻璃碎 震惊 音效"
-      },
-      {
-        "name": "打字机（字幕）",
-        "source": "经典BGM",
-        "scene": "价格攻略：快速列出费用清单、合同条款",
-        "search_key": "打字机 字幕 音效"
-      },
-      {
-        "name": "欢呼（人群）",
-        "source": "经典BGM",
-        "scene": "搬入新居：朋友帮忙搬家、开暖房派对",
-        "search_key": "欢呼 人群 音效"
-      },
-      {
-        "name": "咻（转场）",
-        "source": "抖音网红",
-        "scene": "房源快剪：多套房源快速切换",
-        "search_key": "咻 转场 音效"
-      },
-      {
-        "name": "雨声+雷声（氛围）",
-        "source": "经典BGM",
-        "scene": "冬日保暖改造：窗外下雨，室内温暖对比",
-        "search_key": "雨声 雷声 氛围 音效"
+        "name": "《日照金山氛围版》风声",
+        "source": "网络热梗",
+        "scene": "房源视野/城市天际线",
+        "search_key": "风 声 音效"
       }
     ]
   },
   "deepseek_status": {
     "ok": true,
-    "checked_at": "2026-11-23T08:27:10Z"
+    "checked_at": "2026-11-30T09:16:54Z"
   },
   "ai_stale": false,
   "analysis": {
     "like_winners": [
       {
-        "title": "《租房三年，我靠“赛里木湖蓝”把出租屋刷成了网红打卡点》",
+        "title": "《租房三年，我给房东交了辆宝马》",
         "likes": "8,234",
         "plays": "12.5万播放",
-        "hook": "房东说退租时墙要恢复原样？我花了200块，把赛里木湖搬进了10㎡卧室！",
-        "structure": "0-3秒：对比镜头（原白墙vs刷后蓝墙+海鸥投影）；3-8秒：刷漆过程快剪+成本清单（漆80元/滚筒20元/投影灯100元）；8-12秒：成片展示（关灯+投影海鸥雨效果）；12-15秒：口播“退租前用湿抹布一擦就掉，房东看了都想涨租”",
-        "reason": "蹭小红书顶流“赛里木湖”+“海鸥雨”视觉热点，用极低成本改造制造强反差，可复制性极高。",
-        "bgm": "《Blue Hour》- 纯音乐版"
+        "hook": "别划走！算完这笔账，我连夜想买房。",
+        "structure": "0-3s 钩子：手写账单特写+震惊表情；3-10s 逐项列出房租、水电、物业费，用红色马克笔圈出总额；10-20s 对比同城房贷月供，制造心理落差；20-30s 反转：租房自由但钱包流泪，引导评论区晒账单。",
+        "reason": "用具体数字制造冲击，激发租房人群共鸣与讨论欲，可复制性强。",
+        "bgm": "《Cupid》加速版"
       },
       {
-        "title": "《年底续约，我用“国考准考证”套路房东降了300块》",
-        "likes": "7,891",
+        "title": "《年底续约，我用三句话让房东降了800》",
+        "likes": "7,566",
         "plays": "10.2万播放",
-        "hook": "房东阿姨，我下周要考国考了，要是续约能便宜点，我保证考上公务员帮你宣传房源！",
-        "structure": "0-3秒：手持准考证对镜头+房东微信聊天截图；3-8秒：演房东语音“你这孩子真会说话”；8-12秒：续约合同特写+月租从2800降到2500；12-15秒：口播“年底续约别硬砍，给房东一个‘未来人设’比哭穷管用”",
-        "reason": "绑定抖音热榜“国考准考证”话题，把租房谈判包装成幽默故事，年底续约刚需+情绪价值拉满。",
-        "bgm": "《好运来》- 搞笑加速版"
+        "hook": "房东说续约涨500，我反手砍了800。",
+        "structure": "0-3s 冲突开场：微信聊天记录截图；3-8s 还原谈判话术（三句关键句）；8-15s 分析房东心理+市场行情数据；15-20s 结果展示新合同，引导收藏备用。",
+        "reason": "强实用干货+谈判技巧，年底续约刚需，收藏率高。",
+        "bgm": "《悬溺》轻快版"
       },
       {
-        "title": "《我把“黄金3600美元”做成了租房账单，室友看完沉默了》",
-        "likes": "6,542",
+        "title": "《独居女生冬日改造：500块把出租屋变暖窝》",
+        "likes": "6,892",
         "plays": "9.8万播放",
-        "hook": "现货黄金都3600美元了，我的房租还在2500人民币，这合理吗？",
-        "structure": "0-3秒：手机金价K线图+房租转账记录同屏；3-8秒：逐项对比“黄金涨幅vs房租涨幅”（手写板动画）；8-12秒：反转“但我的房东说再涨就没人租了”；12-15秒：口播“2026年终盘点：租房才是真正的抗通胀资产”",
-        "reason": "借抖音财经顶流“黄金重返3600”做类比，用数据可视化制造认知冲突，年终盘点属性强。",
-        "bgm": "《Money》- Lisa 副歌卡点"
+        "hook": "房东不让动装修？500块搞定冬日氛围感。",
+        "structure": "0-3s 前后对比：冰冷旧屋vs暖光新家；3-10s 快速展示采购清单（地毯、暖光灯、毛毯、窗户密封条）；10-18s 安装过程快剪；18-22s 成品展示+花费明细；22-25s 引导点赞收藏。",
+        "reason": "低成本改造+季节刚需，视觉反差强，女生受众精准。",
+        "bgm": "《冬日》轻音乐"
       },
       {
-        "title": "《宠物友好公寓实测：我家猫在落地窗前看“海鸥雨”看了一下午》",
+        "title": "《带宠物租房被拒12次，我总结出这套话术》",
+        "likes": "6,234",
+        "plays": "8.9万播放",
+        "hook": "有猫就不配租房吗？第12次被拒后我悟了。",
+        "structure": "0-3s 情绪共鸣：抱着猫坐在地上；3-10s 列出被拒经历（截图+录音）；10-18s 分享成功话术（主动出示疫苗本、押金加倍、签宠物协议）；18-22s 呼吁宠物友好房源；22-25s 互动提问。",
+        "reason": "宠物友好话题热度高，情感+解决方案双驱动，评论区易爆发。",
+        "bgm": "《小猫咪》治愈版"
+      },
+      {
+        "title": "《2025租房年终盘点：我搬了3次家，踩了8个坑》",
         "likes": "5,876",
-        "plays": "8.4万播放",
-        "hook": "租房党养猫最怕房东说“不许养”，我找到一家猫能看海的公寓，月租才3200！",
-        "structure": "0-3秒：猫趴在落地窗前的背影+窗外海鸥飞过；3-8秒：公寓宠物设施快剪（猫爬架/宠物洗澡间/草坪）；8-12秒：采访管家“宠物押金只收500，退租无损坏全退”；12-15秒：口播“年底续约宠物友好房源清单我放评论区了”",
-        "reason": "精准切中“宠物友好”运营方向+小红书“海鸥雨”视觉热点，用萌宠做钩子降低广告感。",
-        "bgm": "《Cat Cafe》- 轻爵士"
-      },
-      {
-        "title": "《蒸了一锅“奶香爆米花馒头”，我的出租屋冬日暖到犯规》",
-        "likes": "5,432",
         "plays": "7.6万播放",
-        "hook": "出租屋没暖气？我靠一锅爆米花馒头，让整个楼道都来敲门问配方！",
-        "structure": "0-3秒：掀锅盖瞬间热气腾腾+馒头开花特写；3-8秒：制作过程快剪（和面/发酵/蒸制）；8-12秒：室友围坐吃馒头+暖光灯氛围；12-15秒：口播“冬日租房幸福感，有时候就差一锅热馒头”",
-        "reason": "嫁接小红书“奶香爆米花馒头”美食热点到“冬日保暖改造”场景，低成本高情绪价值。",
-        "bgm": "《小美满》- 周深 片段"
+        "hook": "今年搬了三次家，每一个坑都是真金白银。",
+        "structure": "0-3s 快闪三个搬家纸箱镜头；3-12s 逐一盘点坑点（隔音、中介费、二房东、退押金）；12-20s 给出避坑建议；20-25s 总结：租房也是成长，引导评论区分享。",
+        "reason": "年终盘点形式契合季节，真实经历+避坑指南，转发率高。",
+        "bgm": "《岁月神偷》钢琴版"
       }
     ],
     "view_winners": [
       {
-        "title": "《耗时三年，我把古诗词里的“租房漂泊”拍成了纪录片》",
-        "likes": "4,321",
-        "plays": "68.3万播放",
-        "hook": "三年搬了四次家，我把每一次搬家都拍成了古诗词里的那句“独在异乡为异客”。",
-        "structure": "0-3秒：空房间+行李箱+古诗字幕“独在异乡为异客”；3-10秒：四次搬家混剪（不同城市/不同房间/不同室友）；10-25秒：旁白念诗+对应画面（“月落乌啼霜满天”配深夜加班回家）；25-30秒：最后定格在新家窗景+字幕“此心安处是吾乡”",
-        "reason": "嫁接小红书“古诗词里的中国”顶流话题，把租房漂泊情绪升华为文化共鸣，完播率极高。",
-        "bgm": "《琵琶语》- 林海 纯音乐"
+        "title": "《我把出租屋拍成了古诗词里的中国》",
+        "likes": "4,567",
+        "plays": "18.6万播放",
+        "hook": "谁说出租屋不能有诗意？看我用一扇窗拍出四季。",
+        "structure": "0-3s 窗景空镜+古诗词字幕；3-12s 同一窗户不同季节变化（快剪+转场）；12-20s 展示布置细节（竹帘、灯笼、茶具）；20-25s 成品画面+诗句落版；25-30s 引导关注。",
+        "reason": "结合小红书古诗词热点，视觉美感强，租房也能有品质生活。",
+        "bgm": "《琵琶语》古风版"
       },
       {
-        "title": "《黄山迎客松教会我的租房哲学：位置比装修重要一万倍》",
-        "likes": "3,987",
-        "plays": "52.1万播放",
-        "hook": "黄山迎客松长在悬崖上都能成中国名片，你租房还在纠结墙纸颜色？",
-        "structure": "0-3秒：迎客松航拍+字幕“位置决定命运”；3-10秒：对比三套同价位房源（郊区精装vs市区老破小vs地铁口毛坯）；10-20秒：实地测通勤时间+周边配套快剪；20-30秒：口播“租房第一性原理：地段>采光>装修，别被精装房骗了”",
-        "reason": "借抖音热榜“黄山迎客松”做类比，把旅游热点转化为租房决策干货，知识增量+热点流量双吃。",
-        "bgm": "《大梦》- 瓦依那 副歌"
+        "title": "《租房党看海鸥雨：我在阳台实现了旅行自由》",
+        "likes": "3,890",
+        "plays": "15.2万播放",
+        "hook": "不用去海边，我家阳台就有海鸥雨。",
+        "structure": "0-3s 阳台视角海鸥群飞（实拍）；3-10s 介绍租房位置（近海/江）；10-18s 展示阳台布置（折叠椅、咖啡、望远镜）；18-22s 分享租房选房技巧（看朝向、楼层）；22-25s 引导评论。",
+        "reason": "借势小红书海鸥雨热点，展示租房附加价值，视觉冲击强。",
+        "bgm": "《海鸥》轻快民谣"
       },
       {
-        "title": "《APEC红利看得见摸得着？我在租房账单里找到了》",
+        "title": "《在出租屋蒸出奶香爆米花馒头，房东都来敲门》",
         "likes": "3,456",
-        "plays": "48.7万播放",
-        "hook": "APEC开完会，我的房租降了200块，你敢信？",
-        "structure": "0-3秒：新闻联播APEC画面+房租账单对比；3-10秒：口播解释“城市产业升级→人才流入→公寓竞争→租金优惠”；10-20秒：实拍所在城市人才公寓政策+申请流程；20-30秒：口播“跟着政策红利租房，比砍价管用”",
-        "reason": "绑定抖音时政热榜“APEC红利”，用租房视角解读宏观政策，差异化内容稀缺性强。",
-        "bgm": "《新闻联播片头曲》- 改编轻快版"
+        "plays": "13.8万播放",
+        "hook": "出租屋小厨房也能蒸出全网最香馒头。",
+        "structure": "0-3s 热气腾腾的馒头特写+撕开拉丝；3-10s 快速展示食材和步骤（面粉、牛奶、玉米粒）；10-18s 蒸制过程+等待时的小厨房布置；18-22s 成品试吃+房东敲门彩蛋；22-25s 引导收藏。",
+        "reason": "结合小红书美食热点，租房生活烟火气，治愈系内容易传播。",
+        "bgm": "《小厨房》轻音乐"
       },
       {
-        "title": "《我拍到了“海鸥雨”，也拍到了租房党最想要的窗景》",
-        "likes": "3,210",
-        "plays": "45.2万播放",
-        "hook": "为了这扇能看海鸥雨的窗，我願意多付500块房租。",
-        "structure": "0-3秒：海鸥群飞过窗前的慢镜头；3-10秒：房间内景+窗景对比（同小区朝北vs朝南价差）；10-20秒：口播“租房选窗景的3个隐藏技巧”（楼层/朝向/遮挡物）；20-30秒：成片展示+“评论区发你城市的海鸥窗景房源”",
-        "reason": "直接蹭小红书“海鸥雨”视觉顶流，把美景转化为租房选房标准，收藏率极高。",
-        "bgm": "《海鸥》- 纯音乐钢琴版"
+        "title": "《我的家庭旅行像打副本，但租房布置让我天天度假》",
+        "likes": "3,012",
+        "plays": "11.5万播放",
+        "hook": "带娃旅行像打副本？不如把出租屋改成度假村。",
+        "structure": "0-3s 孩子在家玩闹+旅行行李对比；3-10s 展示出租屋改造（帐篷、投影、主题墙）；10-18s 家庭日常片段（亲子阅读、电影夜）；18-22s 分享低成本布置清单；22-25s 引导互动。",
+        "reason": "借势家庭旅行热点，切入家庭租房场景，情感共鸣强。",
+        "bgm": "《宝贝》温馨版"
       },
       {
-        "title": "《我的家庭旅行像打副本，我的租房改造也是》",
-        "likes": "2,876",
-        "plays": "41.5万播放",
-        "hook": "带爸妈旅行像打副本，改造出租屋也是——BOSS是房东，通关奖励是押金全退。",
-        "structure": "0-3秒：游戏界面UI+“租房改造副本”字幕；3-10秒：分关卡展示（第一关：刷墙/第二关：换灯/第三关：软装）；10-20秒：每关“BOSS战”搞笑演绎（房东查房/室友捣乱）；20-30秒：通关画面+押金到账截图",
-        "reason": "嫁接小红书“家庭旅行打副本”游戏化叙事，把枯燥改造过程变成闯关爽文，年轻租客共鸣强。",
-        "bgm": "《超级玛丽》- 8bit 混音版"
+        "title": "《耗时三年，我在出租屋拍下了日照金山》",
+        "likes": "2,789",
+        "plays": "10.3万播放",
+        "hook": "租房三年，我拍到了别人旅行才看到的日照金山。",
+        "structure": "0-3s 日照金山延时片段；3-10s 讲述租房位置（西向阳台/顶楼）；10-18s 展示拍摄设备和等待过程；18-22s 分享租房选朝向技巧；22-25s 引导关注。",
+        "reason": "借势小红书日照金山热点，租房视角独特，视觉震撼+实用建议。",
+        "bgm": "《Golden Hour》纯音乐"
       }
     ],
     "summary": {
-      "type_dist": "热点嫁接改造型 30% | 租房谈判故事型 25% | 政策/数据解读型 20% | 宠物友好型 15% | 美食治愈型 10%",
-      "duration": "15-30秒占60% | 30-60秒占30% | 60秒以上占10%",
-      "bgm_preference": "纯音乐/轻爵士占45% | 热门歌曲副歌卡点占35% | 搞笑音效/游戏8bit占20%",
-      "cover_style": "大字标题+对比图（改造前后/价格对比）占50% | 高颜值窗景/宠物出镜占30% | 手写板/数据可视化占20%",
-      "publish_time": "工作日 12:00-13:00 占35% | 晚间 19:00-21:00 占40% | 周末上午 10:00-11:00 占25%"
+      "type_dist": "价格对比型 30% | 情感故事型 25% | 实用干货型 25% | 视觉美学型 20%",
+      "duration": "15-25秒 60% | 25-35秒 30% | 35秒以上 10%",
+      "bgm_preference": "轻快治愈系 40% | 情感钢琴版 30% | 古风/民谣 20% | 热门加速版 10%",
+      "cover_style": "前后对比拼图 35% | 大字标题+人物表情 30% | 高颜值场景空镜 25% | 聊天记录截图 10%",
+      "publish_time": "工作日 20:00-22:00 40% | 周末 10:00-12:00 30% | 午休 12:00-13:00 20% | 其他 10%"
     }
   },
   "calendar": {
-    "week_title": "11月第5周选题规划（年末冲刺·暖冬租房指南）",
+    "week_title": "12月第2周选题规划（年末冲刺·暖冬租房季）",
     "plans": [
       {
-        "day": "周一 11/30",
-        "title": "《2026最后一个月！上海租房账单大公开💸应届生必看》",
+        "day": "周一 12/7",
+        "title": "《应届生第一个月工资条💸房租只花1/5？我惊了！》",
         "type": "算账对比型",
         "audience": "上海应届毕业生",
-        "bgm": "轻快节奏的《Money》- Lisa",
+        "bgm": "轻快节奏的《Money》remix版",
         "time": "12:00",
-        "summary": "借势『2027国考准考证打印』热点，引出应届生初入职场租房开销。详细拆解自己第一年租房总花费（房租+水电+通勤），对比『地铁口民用水电押一付一』房源能省多少钱。结尾互动：评论区晒出你的租房账单，抽3人送暖冬礼包。转化路径：私信『账单』获取同款房源清单。",
+        "summary": "借势抖音#神舟二十三号返回#热点，以‘航天员出舱被抬着走’类比‘应届生第一次看工资条腿软’制造反差。晒出真实工资条与房租账单，植入A卖点（地铁口+民用水电+押一付一），强调通勤省时、水电省钱。结尾发起‘你的房租占工资多少？’投票互动，引导私信获取同款房源清单。",
         "type_note": "算账对比型"
       },
       {
-        "day": "周二 12/1",
-        "title": "《上海打工人下班后の3㎡快乐！拎包入住竟有健身房？🏋️》",
+        "day": "周二 12/8",
+        "title": "《上海打工人下班后的3小时🏃‍♀️我靠健身房续命！》",
         "type": "场景生活型",
         "audience": "青年白领",
-        "bgm": "慵懒爵士《Lazy Sunday》",
+        "bgm": "轻电子《Alive》",
         "time": "18:30",
-        "summary": "结合『美食的尽头是treetree炸鸡』热点，展示下班后回到公寓的放松生活：先去免费健身房暴汗，再到社交公区与邻居分享炸鸡。突出卖点B（拎包入住+健身房+社交公区），营造『租房也能有品质生活』的氛围。互动：投票你下班后最想做什么？转化：点击链接预约公区体验。",
+        "summary": "借小红书#超日常美食教程#热度，反向切入‘打工人的日常不是美食是健身’。展示公寓健身房和社交公区，植入B卖点（拎包入住+健身房+社交公区），演绎下班后健身、邻居社交场景。设计‘带你看公区’第一视角，评论区抽3人送健身体验券，引导预约看房。",
         "type_note": "场景生活型"
       },
       {
-        "day": "周三 12/2",
-        "title": "《情侣租房必看！如何用押一付一住进地铁口神仙一居室？🚇》",
+        "day": "周三 12/9",
+        "title": "《情侣租房不吵架指南💑看完省下3次分手！》",
         "type": "干货攻略型",
         "audience": "情侣租客",
-        "bgm": "轻快吉他《Love is Easy》",
-        "time": "12:00",
-        "summary": "借势小红书『用万能旅行拍照姿势美美出片』热点，以情侣拍照打卡公寓为切入点，分享选房攻略：地铁口通勤、民用水电省钱、押一付一减轻压力。植入卖点A，并展示公寓内适合拍照的角落。互动：带话题#上海情侣租房 晒合照，抽送情侣对杯。转化：私信『情侣』获取专属房源。",
+        "bgm": "甜蜜轻音乐《Love is Easy》",
+        "time": "20:00",
+        "summary": "借小红书#我的家庭旅行更像是打副本#热点，类比情侣租房像‘打副本’，需要攻略。列出情侣合租5大坑（水电分摊、采光、收纳），植入C卖点（租金便宜+采光好+可短租）和A卖点（民用水电），提供选房checklist。结尾引导@另一半并私信领取‘情侣租房避坑表’。",
         "type_note": "干货攻略型"
       },
       {
-        "day": "周四 12/3",
-        "title": "《我花了3年才明白…上海租房千万别踩这些坑！😭》",
+        "day": "周四 12/10",
+        "title": "《月租2000在上海能住什么样？🤯看完想立刻搬家！》",
         "type": "反差吐槽型",
-        "audience": "上海应届毕业生",
-        "bgm": "略带悬疑的《Trap》",
-        "time": "19:00",
-        "summary": "借势『稳股市三项新政发布』热点，类比租房市场政策，吐槽黑中介、假房源、高额水电费等坑。以自身经历讲述踩坑故事，最后引出避坑指南：选择地铁口民用水电押一付一的公寓。互动：评论区分享你踩过的租房坑，点赞前三送搬家券。转化：点击预约看房，免中介费。",
+        "audience": "上海打工人",
+        "bgm": "反转音效+《Wow》",
+        "time": "12:00",
+        "summary": "借抖音#大宋舞王丝滑摇#热度，用‘丝滑’形容看房过程，先吐槽老破小，再反转展示公寓实拍。重点突出C卖点（租金便宜+采光好+可短租）和B卖点（拎包入住），用前后对比制造反差。评论区发起‘你租过最离谱的房子’征集，引导私信获取同价位房源。",
         "type_note": "反差吐槽型"
       },
       {
-        "day": "周五 12/4",
-        "title": "《上海打工人周末续命指南！在公寓里实现炸鸡自由🍗》",
-        "type": "场景生活型",
-        "audience": "上海打工人",
-        "bgm": "欢快流行《Friday》- Riton",
-        "time": "18:00",
-        "summary": "结合『美食的尽头是treetree炸鸡』热点，展示周末在公寓社交公区举办炸鸡派对，邀请邻居一起分享美食。突出卖点B（社交公区+健身房），营造温暖社区氛围。互动：报名参加本周公寓炸鸡派对，限10人。转化：私信『派对』加入活动群，同步推荐可短租房源。",
-        "type_note": "场景生活型"
+        "day": "周五 12/11",
+        "title": "《年底续约被涨租500？😤我反手换了这家公寓！》",
+        "type": "故事走心型",
+        "audience": "青年白领",
+        "bgm": "温情钢琴《River Flows in You》",
+        "time": "19:00",
+        "summary": "借小红书#定格这一刻的日照金山#热点，寓意‘找到好房像看到日照金山一样幸运’。讲述粉丝真实续约被涨租、果断换房的故事，植入A卖点（押一付一+民用水电）和B卖点（社交公区）。结尾发起‘你续约被涨租了吗？’话题，私信送年底续约优惠券。",
+        "type_note": "故事走心型"
       },
       {
-        "day": "周六 12/5",
-        "title": "《冬日暖居改造！500元搞定出租屋氛围感🔥》",
+        "day": "周六 12/12",
+        "title": "《周末宅家改造🏠10元让出租屋暖10度！》",
         "type": "改造展示型",
-        "audience": "青年白领",
-        "bgm": "温馨轻音乐《Cozy Winter》",
+        "audience": "情侣租客/青年白领",
+        "bgm": "轻快DIY背景乐《Happy》",
         "time": "12:00",
-        "summary": "借势小红书『定格这一刻的日照金山』热点，以『把日照金山搬进出租屋』为创意，用暖色调灯光、毛毯、香薰等改造出租屋，花费仅500元。突出卖点C（采光好+租金便宜+可短租），展示改造前后对比。互动：投票你最想改造哪个角落？转化：私信『改造』获取清单和房源链接。",
+        "summary": "借小红书#拼豆上也可以作画了#热点，用‘拼豆’比喻小成本改造，展示10元保暖好物（门窗密封条、地毯、暖光灯）。植入C卖点（采光好）和B卖点（拎包入住），强调不用大改也能暖冬。视频结尾抽奖送同款保暖套装，引导关注+私信获取改造清单。",
         "type_note": "改造展示型"
       },
       {
-        "day": "周日 12/6",
-        "title": "《沪漂第1年，我在公寓找到了家的感觉🏠》",
-        "type": "故事走心型",
-        "audience": "上海应届毕业生",
-        "bgm": "温暖钢琴《Home》- Michael Bublé",
+        "day": "周日 12/13",
+        "title": "《独居女生看房必查的5个安全细节🔍第3个最容易被忽略！》",
+        "type": "安全攻略型",
+        "audience": "上海应届毕业生/青年白领",
+        "bgm": "悬疑感轻音乐《Safe》",
         "time": "19:00",
-        "summary": "借势小红书『我的家庭旅行更像是打副本』热点，讲述自己作为沪漂第一年的租房故事：从孤独到在公寓社交公区结识朋友，找到归属感。植入卖点B（社交公区）和卖点A（地铁口便利），引发情感共鸣。互动：评论区分享你的沪漂故事，抽5人送暖心晚餐。转化：点击链接，加入我们的租客社区。",
-        "type_note": "故事走心型"
+        "summary": "借抖音#航天员出舱为什么要抬着走#热点，类比‘安全细节决定出舱安全’，引出独居租房安全。实地演示门锁、监控、消防通道、隐私窗户、物业响应5项检查，植入A卖点（地铁口）和B卖点（公区监控）。结尾发起‘你最看重哪个安全细节？’投票，私信领取看房安全清单。",
+        "type_note": "安全攻略型"
       }
     ]
   },
@@ -1096,82 +1026,139 @@
     "competitors": [
       {
         "name": "🏠 自如租房",
-        "posts": "7条",
+        "posts": "6条",
         "max_likes": "3.1万",
-        "hot_topic": "年终租房账单盘点＋续约优惠倒计时",
+        "hot_topic": "毕业季租房账单+冬日暖心改造",
         "hot_video": {
-          "title": "在上海租了3年自如，我把每一笔钱都算给你看",
-          "summary": "博主以第一视角展示三年租房总支出，拆解服务费、水电、保洁等隐性成本，并对比今年续约优惠后的实际到手价。视频结尾给出年底续约砍价话术，引导评论区晒自己的租房账单。",
-          "data": "播放128.6万·点赞3.1万·完播率42%·评论2860条"
+          "title": "在上海月租3000能租到什么神仙房子？",
+          "summary": "视频以第一视角探访自如一套位于上海闵行区的合租房，展示房间的冬日保暖改造（加厚窗帘、地毯、暖风机）和公共区域。博主计算了月度租房账单（房租+水电+服务费）并对比周边竞品价格，强调自如的保洁和维修服务省心。结尾引导评论区留言“你的租房账单”，并预告年底续约优惠活动。",
+          "data": "播放量12.8万·点赞3.1万·完播率42%·评论856条"
         }
       },
       {
         "name": "🏢 魔方公寓",
         "posts": "5条",
-        "max_likes": "1.8万",
-        "hot_topic": "冬日社区暖冬派对＋宠物友好楼层开放日",
+        "max_likes": "1.9万",
+        "hot_topic": "社区圣诞派对+宠物友好开放日",
         "hot_video": {
-          "title": "魔方公寓暖冬派对vlog：一个人租房也能有邻居",
-          "summary": "记录魔方公寓组织的暖冬火锅派对和宠物开放日，展示公区台球桌、共享厨房和宠物洗护角的实际使用场景。视频强调‘拎包入住＋社群活动’的集中式公寓体验，评论区大量询问门店位置和宠物政策。",
-          "data": "播放76.4万·点赞1.8万·完播率38%·评论1930条"
+          "title": "魔方公寓圣诞游园会vlog｜和邻居一起做姜饼人",
+          "summary": "记录魔方公寓上海某门店举办的圣诞主题社区活动，租客们一起装饰圣诞树、制作姜饼人、交换礼物。视频重点展示公寓的公共厨房和活动区，并穿插对几位租客的采访，他们提到“住在这里不孤单”。结尾露出公寓的宠物友好政策，欢迎带宠入住。",
+          "data": "播放量8.5万·点赞1.9万·完播率38%·评论423条"
         }
       },
       {
-        "name": "🌿 V领地",
-        "posts": "6条",
-        "max_likes": "2.6万",
-        "hot_topic": "老破小爆改青年公寓＋冬日保暖改造清单",
-        "hot_video": {
-          "title": "15㎡老破小爆改，冬天不开空调也能暖到穿短袖",
-          "summary": "UP主用3000元预算改造V领地一间15㎡朝北房间，重点展示门窗密封条、加厚窗帘和地暖垫的保暖效果。视频前后对比强烈，穿插租房改造避坑指南，结尾附改造清单和链接。",
-          "data": "播放102.3万·点赞2.6万·完播率45%·评论2140条"
-        }
-      },
-      {
-        "name": "💑 城家公寓",
+        "name": "🏙️ V领地",
         "posts": "4条",
-        "max_likes": "1.2万",
-        "hot_topic": "情侣年底续约攻略＋一居室暖冬布置",
+        "max_likes": "2.4万",
+        "hot_topic": "老破小改造年终盘点+冬日暖居",
         "hot_video": {
-          "title": "情侣租房一年花多少钱？城家一居室真实账单公开",
-          "summary": "情侣博主公开在城家公寓租住一居室一年的全部开销，包括房租、水电、通勤和布置费用，并对比续约前后的价格差异。视频重点展示暖冬软装布置和双人办公区改造，评论区多为询问续约折扣和户型。",
-          "data": "播放48.7万·点赞1.2万·完播率35%·评论860条"
+          "title": "爆改15㎡老破小，变身冬日治愈系小窝",
+          "summary": "UP主租下V领地一套15㎡的老旧单间，用2000元预算进行改造：贴暖色调墙纸、铺毛绒地毯、加装智能取暖器，并利用垂直空间收纳。改造前后对比强烈，弹幕刷屏“太治愈了”。视频最后列出改造清单和花费，并提到V领地年底续约可免一个月租金。",
+          "data": "播放量10.2万·点赞2.4万·完播率45%·评论612条"
+        }
+      },
+      {
+        "name": "🏨 城家公寓",
+        "posts": "3条",
+        "max_likes": "1.2万",
+        "hot_topic": "情侣租房年终总结+家庭式公寓体验",
+        "hot_video": {
+          "title": "情侣在上海租房的第三年，我们决定续约了",
+          "summary": "一对情侣分享在城家公寓居住三年的体验，从刚毕业的合租房到如今的一室一厅，展示公寓的家庭式布局和周边配套。他们提到城家的管家服务、年底续约折扣和宠物友好政策，并对比了其他品牌。视频以温馨的晚餐场景结尾，强调“家”的感觉。",
+          "data": "播放量5.6万·点赞1.2万·完播率35%·评论287条"
         }
       }
     ],
     "comment_insights": [
-      "1️⃣ 续约优惠 — 出现频率最高，四家竞品评论区均有大量‘年底续约有没有折扣’‘现在续约划算吗’类提问，用户对价格敏感度在年末显著上升",
-      "2️⃣ 宠物友好 — 魔方和V领地评论区高频出现‘能养猫吗’‘有没有宠物楼层’，宠物政策已成为青年租客选房的核心决策因素之一",
-      "3️⃣ 保暖与隔音 — 冬日改造类视频下集中反馈‘朝北房间冷不冷’‘隔音怎么样’，租客对冬季居住舒适度的关注度明显提升",
-      "4️⃣ 通勤与地铁距离 — 自如和城家评论区多次追问‘离地铁站多远’‘通勤到人民广场多久’，位置仍是租房决策第一优先级"
+      "1️⃣ 价格与账单透明 — 出现频率最高，用户强烈要求明确标出房租、水电、服务费等明细，并对隐藏费用敏感。",
+      "2️⃣ 宠物友好政策 — 大量评论询问是否允许养宠物、有无宠物设施，宠物友好成为租房决策关键因素之一。",
+      "3️⃣ 冬日保暖与改造 — 用户关注房间的保暖效果和低成本改造方案，求推荐取暖设备和改造技巧。",
+      "4️⃣ 续约优惠与折扣 — 年底续约优惠是评论热点，用户对比各品牌折扣力度，并询问是否有免租期。",
+      "5️⃣ 社区活动与邻里关系 — 对魔方公寓的社区活动表示羡慕，希望自己住的公寓也能组织类似聚会。"
     ],
     "industry_intel": {
       "tag": "行业动态",
-      "title": "上海长租公寓年末续约战提前打响，集中式品牌加码社群与宠物权益",
-      "content": "进入第47周，上海主要长租公寓品牌纷纷提前启动年底续约优惠，折扣力度普遍在8.5-9折并叠加免租期。集中式公寓品牌同步加码社群活动和宠物友好楼层，以差异化权益争夺年末换租与续约客群，行业竞争从价格战转向‘价格＋服务’组合战。"
+      "title": "上海长租公寓年底续约战开启，宠物友好成新卖点",
+      "content": "据行业监测，2026年11月末上海长租公寓市场进入续约高峰期，自如、魔方等头部品牌纷纷推出续约优惠（如免租期、折扣券），并加大宠物友好设施投入以提升租客留存。同时，社交媒体上“租房账单”“冬日改造”内容热度攀升，成为品牌营销重点。"
     },
     "insights": [
-      "1️⃣ 本周内上线‘年终租房账单’模板工具，引导租客晒账单并绑定续约优惠券，直接截流自如的账单话题流量",
-      "2️⃣ 48小时内发布宠物友好楼层实拍短视频，明确标注宠物政策与清洗费，抢占魔方评论区高频的宠物决策需求",
-      "3️⃣ 推出‘冬日保暖改造包’（密封条＋加厚窗帘＋地暖垫）作为续约赠品，对标V领地改造内容，降低朝北房源退租率",
-      "4️⃣ 在房源详情页和短视频中统一标注‘地铁步行X分钟＋通勤至核心商圈时长’，直接回应评论区最高频的通勤距离追问"
+      "1️⃣ 推出“透明账单”专题内容 — 制作短视频详细拆解我方公寓的房租、水电、服务费构成，对比竞品隐藏费用，突出价格透明优势，并在评论区置顶账单模板。",
+      "2️⃣ 强化宠物友好宣传 — 拍摄宠物友好房间改造和宠物社区活动视频，展示宠物设施（如宠物乐园、清洁站），并推出“带宠入住免清洁费”年底优惠。",
+      "3️⃣ 发起“冬日暖居改造大赛” — 邀请租客投稿低成本保暖改造方案，设置奖品（如取暖器、免租券），并在视频中植入我方公寓的保暖设施和续约优惠。",
+      "4️⃣ 联合本地宠物品牌做跨界活动 — 与宠物食品/用品品牌合作，在公寓公共区域举办宠物圣诞派对，吸引年轻租客参与并产出UGC内容，提升品牌曝光。"
     ]
   },
   "ref_ideas": {
     "ideas": [
       {
-        "title": "#应届生租房避坑指南",
+        "title": "#上海租房避坑测评",
+        "platform": "抖音",
+        "exposure": "8200万播放",
+        "tip": "测评对比类内容经久不衰，应届生最怕踩坑。借势‘中国男篮致歉’的热点，用‘致歉’体做反差开场，吸引眼球。可搭配实地拍摄+字幕对比，情绪从愤怒到安心，互动引导评论区晒踩坑经历。",
+        "captions": [
+          {
+            "label": "文案1 · 反差版",
+            "text": "对不起，我来晚了！😭 在上海租房被坑了3次才找到这家：地铁口+民用水电+押一付一，应届生直接抄作业！#上海租房 #应届生租房 #租房避坑"
+          },
+          {
+            "label": "文案2 · 干货版",
+            "text": "测评了10家上海长租公寓，只有这家敢公开水电账单！⚡️民用水电+押一付一，地铁口步行5分钟，打工人快码住！#租房测评 #上海打工人 #民用水电"
+          }
+        ],
+        "tag": "👀 可参考创意",
+        "tagClass": "tag-idea",
+        "sources": [
+          {
+            "url": "https://www.xiaohongshu.com/explore",
+            "label": "小红书参考"
+          },
+          {
+            "url": "https://www.douyin.com/",
+            "label": "抖音参考"
+          }
+        ]
+      },
+      {
+        "title": "#沪漂的深夜食堂",
         "platform": "小红书",
-        "exposure": "1200万浏览",
-        "tip": "借势国考打印准考证热点，吸引应届生关注。以测评对比形式列出5个常见租房坑，搭配公寓实拍和合同细节对比图，增强信任感。结尾引导互动：你踩过哪个坑？",
+        "exposure": "6300万浏览",
+        "tip": "情感共鸣类内容容易引发沪漂共鸣。借势‘超日常美食教程’热点，用深夜做饭场景带出公寓厨房和社交公区，营造温暖归属感。视觉上暖色调+烟火气，互动提问‘你的深夜食堂是什么？’",
+        "captions": [
+          {
+            "label": "文案1 · 走心版",
+            "text": "加班到10点，回到公寓的共享厨房煮碗面🍜 邻居小姐姐递来一把青菜，瞬间破防…原来沪漂也能有家的温度。#沪漂 #长租公寓 #深夜食堂"
+          },
+          {
+            "label": "文案2 · 幽默版",
+            "text": "谁说上海只有便利店？我家公寓楼下就是美食街，深夜食堂竟是我自己！🍳 拎包入住+健身房+社交公区，胖了别怪我…#上海租房 #社交公区 #打工人日常"
+          }
+        ],
+        "tag": "👀 可参考创意",
+        "tagClass": "tag-idea",
+        "sources": [
+          {
+            "url": "https://www.xiaohongshu.com/explore",
+            "label": "小红书参考"
+          },
+          {
+            "url": "https://www.douyin.com/",
+            "label": "抖音参考"
+          }
+        ]
+      },
+      {
+        "title": "#应届生租房攻略",
+        "platform": "小红书",
+        "exposure": "1.1亿浏览",
+        "tip": "攻略干货类收藏率高，适合应届生。借势‘用万能旅行拍照姿势美美出片’热点，用‘拍照姿势’类比租房看房技巧，轻松有趣。可做图文步骤清单，引导收藏。",
         "captions": [
           {
             "label": "文案1 · 干货版",
-            "text": "刚毕业租房踩过的雷💣 我帮你排了！看房时一定要问清这5点：①水电是民用还是商用？②押金退还条件？③维修责任归谁？④能否短租？⑤地铁距离实测！收藏避坑，省下一个月房租！ #应届生租房 #上海租房 #避坑指南"
+            "text": "应届生第一次租房必看！📝 看房时用这5个拍照姿势，轻松检查采光、通风、隔音…亲测有效！附上海地铁口公寓清单～#应届生租房 #租房攻略 #上海租房"
           },
           {
             "label": "文案2 · 反差版",
-            "text": "别人租房：精致生活🌿 我租房：和中介斗智斗勇😭 直到发现这家长租公寓——民用水电+押一付一+地铁口，终于不用再踩坑了！应届生快冲！ #租房干货 #上海应届生 #长租公寓"
+            "text": "别人拍照出片，我拍照验房📸 没想到这招真管用！采光好+民用水电+押一付一，应届生直接拎包入住，省下中介费吃火锅不香吗？#租房干货 #魔都租房 #毕业生"
           }
         ],
         "tag": "👀 可参考创意",
@@ -1188,18 +1175,18 @@
         ]
       },
       {
-        "title": "#沪漂情侣的租房账单",
+        "title": "#公寓改造冬日小窝",
         "platform": "抖音",
-        "exposure": "8500万播放",
-        "tip": "结合年末冲刺情绪，用情侣日常vlog展示租房开销明细。突出租金便宜+民用水电+可短租卖点，以账单对比形式引发共鸣。结尾发起投票：你的房租占工资多少？",
+        "exposure": "9500万播放",
+        "tip": "改造展示类视觉冲击强，冬季应景。借势‘拼豆上也可以作画了’热点，用‘拼豆’比喻小成本改造，展示公寓原貌vs改造后对比。搭配温馨BGM和快剪，互动征集改造灵感。",
         "captions": [
           {
-            "label": "文案1 · 走心版",
-            "text": "和男友在上海租房3年，终于找到了理想的小家🏠 月租不到4k，民用水电，还能短租！年底续约还有优惠～沪漂情侣们，你们的房租占工资多少？评论区聊聊👇 #沪漂情侣 #上海租房 #情侣小窝"
+            "label": "文案1 · 治愈版",
+            "text": "花500块把出租屋改成冬日小窝❄️ 拼豆式改造，一点点拼出幸福感～采光好+可短租，这个冬天不太冷。#出租屋改造 #冬日保暖 #上海租房"
           },
           {
             "label": "文案2 · 幽默版",
-            "text": "上海情侣租房账单大公开📝 房租3500+水电100+通勤200=3800！比想象中便宜吧？因为选了地铁口+民用水电的公寓，省下的钱吃火锅不香吗？🍲 #租房账单 #上海打工人 #省钱攻略"
+            "text": "房东看了想涨租系列😂 用拼豆的耐心改造出租屋，结果…朋友来了都不想走！拎包入住+采光好，你也能拥有同款小窝～#公寓改造 #租房日常 #魔都生活"
           }
         ],
         "tag": "👀 可参考创意",
@@ -1216,74 +1203,18 @@
         ]
       },
       {
-        "title": "#冬日租房保暖改造",
+        "title": "#宠物友好公寓投票",
         "platform": "小红书",
-        "exposure": "950万浏览",
-        "tip": "借季节热点，展示低成本改造出租屋的保暖好物。突出拎包入住+采光好卖点，搭配暖色调视觉和before/after对比图。结尾互动：你有哪些保暖神器？",
+        "exposure": "5800万浏览",
+        "tip": "互动投票类提升参与感，宠物友好是年末热点。借势‘我拍到了海鸥雨’热点，用宠物与自然和谐画面引出公寓宠物友好政策。发起投票‘你租房最看重什么？’，评论区抽奖送宠物礼包。",
         "captions": [
           {
-            "label": "文案1 · 干货版",
-            "text": "出租屋秒变温暖小窝🔥 百元搞定冬日保暖改造！①加厚窗帘挡风②地毯+暖光灯③桌面暖风机。选房时记得挑采光好的，白天阳光满满超治愈～ #冬日租房 #出租屋改造 #保暖好物"
+            "label": "文案1 · 互动版",
+            "text": "投票：你租房会带宠物吗？🐱 我家公寓宠物友好，还有专属遛狗区！评论区晒主子，抽3位送宠物大礼包～#宠物友好公寓 #上海租房 #养宠人"
           },
           {
             "label": "文案2 · 走心版",
-            "text": "在上海的第三个冬天，终于住进了有阳光的房子☀️ 拎包入住，公区有健身房，晚上回来暖暖的。冬天再冷，小窝也是治愈的港湾～ #上海租房 #冬日治愈 #长租公寓"
-          }
-        ],
-        "tag": "👀 可参考创意",
-        "tagClass": "tag-idea",
-        "sources": [
-          {
-            "url": "https://www.xiaohongshu.com/explore",
-            "label": "小红书参考"
-          },
-          {
-            "url": "https://www.douyin.com/",
-            "label": "抖音参考"
-          }
-        ]
-      },
-      {
-        "title": "#宠物友好公寓故事",
-        "platform": "抖音",
-        "exposure": "7200万播放",
-        "tip": "结合宠物友好趋势，用走心故事讲述带宠物租房的困难与温暖。突出社交公区+拎包入住卖点，展示公寓宠物友好设施。结尾互动：你家毛孩子有什么租房趣事？",
-        "captions": [
-          {
-            "label": "文案1 · 走心版",
-            "text": "带着猫猫找房被拒8次😿 直到遇见这家宠物友好公寓！公区有宠物乐园，邻居都是铲屎官～现在每天下班回家，主子在门口等我，超幸福！ #宠物友好租房 #上海养宠 #长租公寓"
-          },
-          {
-            "label": "文案2 · 幽默版",
-            "text": "租房时房东：不能养宠物🙅 我：它是我家人！直到找到这家公寓——宠物友好+健身房+社交公区，猫主子比我住得还舒服😹 铲屎官们冲！ #带宠物租房 #上海宠物友好 #租房故事"
-          }
-        ],
-        "tag": "👀 可参考创意",
-        "tagClass": "tag-idea",
-        "sources": [
-          {
-            "url": "https://www.xiaohongshu.com/explore",
-            "label": "小红书参考"
-          },
-          {
-            "url": "https://www.douyin.com/",
-            "label": "抖音参考"
-          }
-        ]
-      },
-      {
-        "title": "#年底续约优惠大揭秘",
-        "platform": "小红书",
-        "exposure": "680万浏览",
-        "tip": "借年末冲刺热点，以攻略形式盘点年底续约优惠和租房省钱技巧。突出押一付一+租金便宜+可短租卖点，搭配优惠对比图和合同截图。结尾引导互动：你续约时砍价了吗？",
-        "captions": [
-          {
-            "label": "文案1 · 干货版",
-            "text": "年底续约薅羊毛攻略🐑 ①提前1个月谈续约②对比周边租金③争取免租期。我靠这招省了2000+！这家公寓押一付一还能短租，太适合打工人了～ #年底续约 #租房省钱 #上海租房"
-          },
-          {
-            "label": "文案2 · 互动版",
-            "text": "年底续约，房东主动降租500？！😱 快来抄作业！我的公寓年底有续约优惠，民用水电+地铁口，省下的钱够买年货啦～你们续约时砍价了吗？评论区支招👇 #续约优惠 #租房攻略 #上海打工人"
+            "text": "带着猫猫找房太难了…直到遇见这家宠物友好公寓🏠 民用水电+押一付一，终于不用偷偷养宠了！你也有同款经历吗？#宠物租房 #沪漂养宠 #长租公寓"
           }
         ],
         "tag": "👀 可参考创意",
@@ -1302,7 +1233,7 @@
     ]
   },
   "aitools": {
-    "generated_at": "2026-11-23T08:27:10Z",
+    "generated_at": "2026-11-30T09:16:54Z",
     "source": "github",
     "categories": [
       {
@@ -1315,10 +1246,10 @@
             "repo": "langgenius/dify",
             "url": "https://github.com/langgenius/dify",
             "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move ",
-            "stars": 161718,
+            "stars": 162144,
             "language": "Python",
             "license": "NOASSERTION",
-            "pushed_at": "2026-11-23",
+            "pushed_at": "2026-11-30",
             "pros": "可视化编排 AI 工作流/Agent，接入多模型，中文文档完善，社区大",
             "cons": "上手有学习曲线，重度使用需自备服务器",
             "pricing": "免费开源自部署 / 云版付费",
@@ -1329,7 +1260,7 @@
             "repo": "ChatGPTNextWeb/NextChat",
             "url": "https://github.com/ChatGPTNextWeb/NextChat",
             "desc": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go save",
-            "stars": 88985,
+            "stars": 88990,
             "language": "TypeScript",
             "license": "MIT",
             "pushed_at": "2026-10-20",
@@ -1343,10 +1274,10 @@
             "repo": "lobehub/lobehub",
             "url": "https://github.com/lobehub/lobehub",
             "desc": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-            "stars": 86021,
+            "stars": 86286,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "pushed_at": "2026-11-23",
+            "pushed_at": "2026-11-30",
             "pros": "界面美观，聚合 30+ 模型服务商，支持插件与知识库",
             "cons": "高级功能依赖商业 API Key，大文件处理一般",
             "pricing": "免费开源（自备 API Key）",
@@ -1357,7 +1288,7 @@
             "repo": "FoundationAgents/MetaGPT",
             "url": "https://github.com/FoundationAgents/MetaGPT",
             "desc": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
-            "stars": 71425,
+            "stars": 71525,
             "language": "Python",
             "license": "MIT",
             "pushed_at": "2026-01-21",
@@ -1371,10 +1302,10 @@
             "repo": "1Panel-dev/MaxKB",
             "url": "https://github.com/1Panel-dev/MaxKB",
             "desc": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
-            "stars": 23190,
+            "stars": 23233,
             "language": "Python",
             "license": "GPL-3.0",
-            "pushed_at": "2026-11-23",
+            "pushed_at": "2026-11-30",
             "pros": "私有化知识库问答，中文场景好，开箱即用",
             "cons": "需维护服务器，检索效果依赖文档质量",
             "pricing": "免费开源 / 企业版付费",
@@ -1406,7 +1337,7 @@
             "repo": "AUTOMATIC1111/stable-diffusion-webui",
             "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
             "desc": "Stable Diffusion web UI",
-            "stars": 165371,
+            "stars": 165407,
             "language": "Python",
             "license": "AGPL-3.0",
             "pushed_at": "2026-03-02",
@@ -1420,10 +1351,10 @@
             "repo": "Comfy-Org/ComfyUI",
             "url": "https://github.com/Comfy-Org/ComfyUI",
             "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-            "stars": 148204,
+            "stars": 149298,
             "language": "Python",
             "license": "GPL-3.0",
-            "pushed_at": "2026-11-23",
+            "pushed_at": "2026-11-30",
             "pros": "节点式流程可复用，效率高，可控性最强，社区工作流海量",
             "cons": "节点式学习曲线陡，英文界面，排错麻烦",
             "pricing": "完全免费开源",
@@ -1434,7 +1365,7 @@
             "repo": "CompVis/stable-diffusion",
             "url": "https://github.com/CompVis/stable-diffusion",
             "desc": "A latent text-to-image diffusion model",
-            "stars": 73596,
+            "stars": 73615,
             "language": "Jupyter Notebook",
             "license": "NOASSERTION",
             "pushed_at": "2024-06-18",
@@ -1448,10 +1379,10 @@
             "repo": "invoke-ai/InvokeAI",
             "url": "https://github.com/invoke-ai/InvokeAI",
             "desc": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual",
-            "stars": 29145,
+            "stars": 29195,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "pushed_at": "2026-11-23",
+            "pushed_at": "2026-11-30",
             "pros": "界面专业统一画布，适合设计师",
             "cons": "硬件要求高，文档更新较慢",
             "pricing": "免费开源",
@@ -1462,7 +1393,7 @@
             "repo": "Stability-AI/generative-models",
             "url": "https://github.com/Stability-AI/generative-models",
             "desc": "Generative Models by Stability AI",
-            "stars": 27346,
+            "stars": 27349,
             "language": "Python",
             "license": "MIT",
             "pushed_at": "2025-12-16",
@@ -1476,7 +1407,7 @@
             "repo": "Kwai-Kolors/Kolors",
             "url": "https://github.com/Kwai-Kolors/Kolors",
             "desc": "Kolors Team",
-            "stars": 4593,
+            "stars": 4592,
             "language": "Python",
             "license": "Apache-2.0",
             "pushed_at": "2024-11-13",
@@ -1497,10 +1428,10 @@
             "repo": "huggingface/diffusers",
             "url": "https://github.com/huggingface/diffusers",
             "desc": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
-            "stars": 34970,
+            "stars": 34992,
             "language": "Python",
             "license": "Apache-2.0",
-            "pushed_at": "2026-11-23",
+            "pushed_at": "2026-11-30",
             "pros": "集文生图/视频/音频一体，模型最全，生态标准",
             "cons": "库级工具需编程，非开箱即用",
             "pricing": "完全免费开源（自备算力）",
@@ -1511,7 +1442,7 @@
             "repo": "KlingAIResearch/LivePortrait",
             "url": "https://github.com/KlingAIResearch/LivePortrait",
             "desc": "Bring portraits to life!",
-            "stars": 19559,
+            "stars": 19625,
             "language": "Python",
             "license": "NOASSERTION",
             "pushed_at": "2026-06-01",
@@ -1525,7 +1456,7 @@
             "repo": "Huanshere/VideoLingo",
             "url": "https://github.com/Huanshere/VideoLingo",
             "desc": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬",
-            "stars": 19357,
+            "stars": 19436,
             "language": "Python",
             "license": "Apache-2.0",
             "pushed_at": "2026-11-13",
@@ -1539,7 +1470,7 @@
             "repo": "Wan-Video/Wan2.1",
             "url": "https://github.com/Wan-Video/Wan2.1",
             "desc": "Wan: Open and Advanced Large-Scale Video Generative Models",
-            "stars": 17479,
+            "stars": 17526,
             "language": "Python",
             "license": "Apache-2.0",
             "pushed_at": "2026-03-05",
@@ -1553,7 +1484,7 @@
             "repo": "zai-org/CogVideo",
             "url": "https://github.com/zai-org/CogVideo",
             "desc": "text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023)",
-            "stars": 13222,
+            "stars": 13236,
             "language": "Python",
             "license": "Apache-2.0",
             "pushed_at": "2025-11-04",
@@ -1567,7 +1498,7 @@
             "repo": "Lightricks/LTX-Video",
             "url": "https://github.com/Lightricks/LTX-Video",
             "desc": "Official repository for LTX-Video",
-            "stars": 11470,
+            "stars": 11540,
             "language": "Python",
             "license": "Apache-2.0",
             "pushed_at": "2026-11-02",
@@ -1588,10 +1519,10 @@
             "repo": "openai/codex",
             "url": "https://github.com/openai/codex",
             "desc": "Lightweight coding agent that runs in your terminal",
-            "stars": 136186,
+            "stars": 136844,
             "language": "Rust",
             "license": "Apache-2.0",
-            "pushed_at": "2026-11-23",
+            "pushed_at": "2026-11-30",
             "pros": "官方出品，OpenAI 模型能力，终端执行任务",
             "cons": "需 OpenAI Key，国内访问受限，费用较高",
             "pricing": "需付费 API / ChatGPT 订阅",
@@ -1602,10 +1533,10 @@
             "repo": "OpenHands/OpenHands",
             "url": "https://github.com/OpenHands/OpenHands",
             "desc": "🙌 OpenHands: AI-Driven Development",
-            "stars": 94121,
+            "stars": 94591,
             "language": "TypeScript",
             "license": "MIT",
-            "pushed_at": "2026-11-23",
+            "pushed_at": "2026-11-30",
             "pros": "自主完成开发任务（写码/测试/部署），能力强",
             "cons": "复杂任务易偏离，需较强环境与算力",
             "pricing": "免费开源（自备 Key）",
@@ -1616,10 +1547,10 @@
             "repo": "cline/cline",
             "url": "https://github.com/cline/cline",
             "desc": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
-            "stars": 71839,
+            "stars": 71994,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "pushed_at": "2026-11-22",
+            "pushed_at": "2026-11-30",
             "pros": "自主读码/改码/跑命令，支持多模型，本地隐私可控",
             "cons": "深度任务消耗 token 多，配置门槛中等",
             "pricing": "免费开源（自备 Key）/ 企业版付费",
@@ -1630,7 +1561,7 @@
             "repo": "Aider-AI/aider",
             "url": "https://github.com/Aider-AI/aider",
             "desc": "aider is AI pair programming in your terminal",
-            "stars": 50226,
+            "stars": 50323,
             "language": "Python",
             "license": "Apache-2.0",
             "pushed_at": "2026-05-22",
@@ -1644,10 +1575,10 @@
             "repo": "continuedev/continue",
             "url": "https://github.com/continuedev/continue",
             "desc": "open-source coding agent",
-            "stars": 36540,
+            "stars": 36593,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "pushed_at": "2026-11-23",
+            "pushed_at": "2026-11-29",
             "pros": "多 IDE 支持，自由切换任意模型，聊天+补全",
             "cons": "体验略逊商业产品（如 Cursor），需手动配置",
             "pricing": "免费开源（自备 Key）",
@@ -1658,7 +1589,7 @@
             "repo": "TabbyML/tabby",
             "url": "https://github.com/TabbyML/tabby",
             "desc": "Self-hosted AI coding assistant",
-            "stars": 33924,
+            "stars": 33947,
             "language": "Rust",
             "license": "NOASSERTION",
             "pushed_at": "2026-06-30",
